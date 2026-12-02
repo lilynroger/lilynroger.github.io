@@ -23,7 +23,7 @@ description: 浓缩法罗群岛精华的沃格岛一日自驾游记和攻略。�
 :sectnums:
 :imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/day-trip-vagar-faroe/
 
-沃格岛 (Vágar) 是法罗群岛十八个岛中的第三大岛。西边是海鹦岛米基内斯岛 (Mykines)，东边是首都托尔斯港 (Tórshavn) 所在的斯特莱默岛 (Streymoy)。因其丰富的自然奇观而被称为“法罗群岛的缩影”。法罗群岛唯一的机场也在沃格岛上，大多数游客法罗群岛之行的起点就是这里。这篇游记详细记录了我们沃格岛自驾一日游的行程。
+沃格岛 (Vágar) 是法罗群岛十八个岛中的第三大岛。西边是海鹦岛米基内斯岛 (Mykines)，东边是首都托尔斯港 (Tórshavn) 所在的斯特勒姆岛 (Streymoy)。因其丰富的自然奇观而被称为“法罗群岛的缩影”。法罗群岛唯一的机场也在沃格岛上，大多数游客法罗群岛之行的起点就是这里。这篇游记详细记录了我们沃格岛自驾一日游的行程。
 
 toc::[]
 
@@ -141,7 +141,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/day-trip-vag
 [#sandavagur]
 == 桑达沃格
 
-沃格岛西侧的最后一个村子是桑达沃格 (https://visitvagar.fo/en/about5/about-vagar-and-mykines/the-villages/sandavagur[Sandavágur])。从这里沿着 11 号公路一直向北行驶就是连接沃格岛和法罗群岛的主岛斯特莱默岛 (Streymoy) 的海底隧道了。
+沃格岛西侧的最后一个村子是桑达沃格 (https://visitvagar.fo/en/about5/about-vagar-and-mykines/the-villages/sandavagur[Sandavágur])。从这里沿着 11 号公路一直向北行驶就是连接沃格岛和法罗群岛的主岛斯特勒姆岛 (Streymoy) 的海底隧道了。
 
 这个村庄是我们最喜欢的一站，风景如画，特别是村庄教堂极具特色的红色屋顶使其成为法罗群岛最漂亮的教堂之一。教堂旁边还有一个取材于民间传说的牧羊人雕像 (https://visitvagar.fo/en/about5/stories-and-legends0/the-shepherd-of-sondum[The Shepherd of Sondum]).
 

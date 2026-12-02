@@ -42,9 +42,9 @@ toc::[]
 [#vagatunnilin]
 === 沃格隧道
 
-沃格隧道 (Vágatunnilin) 连接西部的机场所在的沃格岛 (Vágar) 和首都托尔斯港 (Tórshavn) 所在的主岛斯特莱默岛 (Streymoy)。具体来说，出口的信息如下：
+沃格隧道 (Vágatunnilin) 连接西部的机场所在的沃格岛 (Vágar) 和首都托尔斯港 (Tórshavn) 所在的主岛斯特勒姆岛 (Streymoy)。具体来说，出口的信息如下：
 
-* Tórshavn / Vestmana: 前往斯特莱默岛的托尔斯港和韦斯特马纳；
+* Tórshavn / Vestmana: 前往斯特勒姆岛的托尔斯港和韦斯特马纳；
 * Sørvágur / Sandavágur: 前往沃格岛的瑟沃格和桑达沃格。
 
 沃格机场是法罗群岛唯一的民用机场，绝大多数游客都是乘飞机抵达这里，然后在机场取车开始自驾游。所以这条隧道基本上是游客们前往其它岛的必经之路。
@@ -52,9 +52,9 @@ toc::[]
 [#eysturoyartunnilin]
 === 东岛隧道
 
-艾斯特洛伊岛隧道 (Eysturoyartunnilin) 即东岛隧道，连接首都托尔斯港所在的主岛斯特莱默岛和东岛 (Eysturoy) 上的两个小镇: 斯特伦杜尔 (Strendur) 和鲁纳维克 (Runavík)。具体说来，东岛隧道有三个出口，分别是：
+艾斯特洛伊岛隧道 (Eysturoyartunnilin) 即东岛隧道，连接首都托尔斯港所在的主岛斯特勒姆岛和东岛 (Eysturoy) 上的两个小镇: 斯特伦杜尔 (Strendur) 和鲁纳维克 (Runavík)。具体说来，东岛隧道有三个出口，分别是：
 
-* Tórshavn: 前往斯特莱默岛的托尔斯港；
+* Tórshavn: 前往斯特勒姆岛的托尔斯港；
 * Strendur: 前往东岛的斯特伦杜尔；
 * Klaksvík / Runavík: 前往东岛的鲁纳维克，进而可以前往博罗伊岛的法罗群岛第二大城市克拉克斯维克。
 
@@ -76,9 +76,9 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 [#sandoyartunnilin]
 === 沙岛隧道
 
-沙岛隧道 (Sandoyartunnilin) 在中文中也叫桑岛隧道，连接着主岛斯特莱默岛及其以南的沙岛 (Sandoy)。具体的出口信息：
+沙岛隧道 (Sandoyartunnilin) 在中文中也叫桑岛隧道，连接着主岛斯特勒姆岛及其以南的沙岛 (Sandoy)。具体的出口信息：
 
-* Tórshavn / Kirkjubøur：前往斯特莱默岛的托尔斯港和奇尔丘伯乌尔；
+* Tórshavn / Kirkjubøur：前往斯特勒姆岛的托尔斯港和奇尔丘伯乌尔；
 * Sandur / Skopun: 前往沙岛的桑杜尔和斯科蓬。
 
 [#undersea_tunnel_fee]
@@ -118,7 +118,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 [#bridge]
 === 海峡大桥
 
-法罗群岛唯一的跨海峡大桥是**斯特莱默大桥** (Streymin Bridge)。这座大桥横跨在主岛斯特莱默岛与东岛艾斯特洛伊岛之间最窄处的海峡 (Sundini) 之上。这座大桥是连接首都托尔斯港和第二大城镇克拉克斯维克之间的 10 号国家公路的一部分。
+法罗群岛唯一的跨海峡大桥是**斯特莱默大桥** (Streymin Bridge)。这座大桥横跨在主岛斯特勒姆岛与东岛艾斯特洛伊岛之间最窄处的海峡 (Sundini) 之上。这座大桥是连接首都托尔斯港和第二大城镇克拉克斯维克之间的 10 号国家公路的一部分。
 
 斯特莱默大桥对自驾游客的意义在于它是免费的，可以省去东岛隧道的通行费。特别是往返于托尔斯港和东岛北部的村镇时，走大桥和走海底隧道的耗时差别不大，即可以观赏沿途风光，还可以省下不少钱。
 

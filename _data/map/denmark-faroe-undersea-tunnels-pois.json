@@ -20,8 +20,8 @@
       "type": "Feature",
       "id": "node/358480514",
       "properties": {
-        "name": "沃格隧道斯特莱默岛出入口",
-        "description": "沃格隧道 (Vágatunnilin) 东端官方出入口，位于斯特莱默岛 (Streymoy) 西海岸的村庄莱纳 (Leynar)。"
+        "name": "沃格隧道斯特勒姆岛出入口",
+        "description": "沃格隧道 (Vágatunnilin) 东端官方出入口，位于斯特勒姆岛 (Streymoy) 西海岸的村庄莱纳 (Leynar)。"
       },
       "geometry": {
         "type": "Point",
@@ -66,7 +66,7 @@
       "id": "node/3906819976",
       "properties": {
         "name": "东岛隧道的托尔斯港出入口",
-        "description": "东岛隧道 (Eysturoyartunnilin) 南端主线官方出入口，位于斯特莱默岛 (Streymoy) 上的首都托尔斯港 (Tórshavn) 北郊。隧道全长 11.2 公里，于 2020 年通车。"
+        "description": "东岛隧道 (Eysturoyartunnilin) 南端主线官方出入口，位于斯特勒姆岛 (Streymoy) 上的首都托尔斯港 (Tórshavn) 北郊。隧道全长 11.2 公里，于 2020 年通车。"
       },
       "geometry": {
         "type": "Point",
@@ -129,8 +129,8 @@
       "type": "Feature",
       "id": "node/6781437897",
       "properties": {
-        "name": "沙岛隧道的斯特莱默岛出入口",
-        "description": "沙岛隧道 (Sandoyartunnilin) 北端官方出入口，位于斯特莱默岛甘姆拉雷特 (Gamlarætt) 码头。隧道全长 10.8 公里，于 2023 年底通车。"
+        "name": "沙岛隧道的斯特勒姆岛出入口",
+        "description": "沙岛隧道 (Sandoyartunnilin) 北端官方出入口，位于斯特勒姆岛甘姆拉雷特 (Gamlarætt) 码头。隧道全长 10.8 公里，于 2023 年底通车。"
       },
       "geometry": {
         "type": "Point",

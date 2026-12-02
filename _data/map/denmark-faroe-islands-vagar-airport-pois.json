@@ -22,7 +22,7 @@
         "name_en": "Tórshavn",
         "category": "city",
         "icon": "city-15",
-        "description": "法罗群岛首府及最大城市，位于斯特莱默岛东南部，拥有历史悠久的廷加内斯半岛旧城区与主要客运港口。"
+        "description": "法罗群岛首府及最大城市，位于斯特勒姆岛东南部，拥有历史悠久的廷加内斯半岛旧城区与主要客运港口。"
       },
       "geometry": {
         "type": "Point",
@@ -78,7 +78,7 @@
         "name_en": "Vágar Airport - Tórshavn Road (Vágatunnilin)",
         "category": "route",
         "route_type": "road_tunnel",
-        "description": "连接沃格岛与斯特莱默岛的 11 号与 10 号主干道，途经全长 4.9 公里的沃格海底隧道（Vágatunnilin），车程约 45 分钟。"
+        "description": "连接沃格岛与斯特勒姆岛的 11 号与 10 号主干道，途经全长 4.9 公里的沃格海底隧道（Vágatunnilin），车程约 45 分钟。"
       },
       "geometry": {
         "type": "LineString",

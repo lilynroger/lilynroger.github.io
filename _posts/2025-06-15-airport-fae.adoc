@@ -114,7 +114,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/airport-fae/
 [#public-transport]
 == 公共交通
 
-沃格机场位于瑟沃格村郊外。沃格岛和斯特莱默岛 (Streymoy) 之间的link:{url-undersea-tunnels}[海底隧道]为机场与首都托尔斯港 (Tórshavn) 以及沿途的众多村庄和居民点提供了便捷的连接。从机场开车到托尔斯港平均需要 40 分钟。
+沃格机场位于瑟沃格村郊外。沃格岛和斯特勒姆岛 (Streymoy) 之间的link:{url-undersea-tunnels}[海底隧道]为机场与首都托尔斯港 (Tórshavn) 以及沿途的众多村庄和居民点提供了便捷的连接。从机场开车到托尔斯港平均需要 40 分钟。
 
 法罗群岛的公共交通由其国家公共交通系统运营商 https://www.ssl.fo/en/timetable/helicopter[Strandfaraskip Landsins, SSL] 负责，主要包括公交车和轮渡，有固定的线路和时间表。其中往返机场和首都可以乘坐 300 路公交车：
 
