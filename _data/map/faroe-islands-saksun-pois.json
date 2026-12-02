@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saksun",
+        "name_zh": "萨克森",
+        "category": "settlement",
+        "min_zoom": 0,
+        "description": "萨克森，法罗群岛斯特勒姆岛西北岸的村庄，以潮汐潟湖、黑沙滩和草顶教堂闻名。",
+        "population": 11,
+        "elevation_m": 197,
+        "osm_id": "node/559626795"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.1712467, 62.2442303]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saksunar kirkja",
+        "name_zh": "萨克森教堂",
+        "category": "poi",
+        "min_zoom": 13,
+        "description": "萨克森教堂，建于 1858 年的传统草顶石木教堂，原建筑曾位于特约尔努维克，后被拆解翻山运至此地重建。",
+        "population": null,
+        "elevation_m": 25,
+        "osm_id": "way/587547166"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.1797194, 62.2463314]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dúvugarðar",
+        "name_zh": "Dúvugarðar 博物馆",
+        "category": "poi",
+        "min_zoom": 13,
+        "description": "位于萨克森的 17 世纪传统草顶农舍博物馆，至今仍是一座正常运营的牧羊农场。",
+        "population": null,
+        "elevation_m": 35,
+        "osm_id": "node/4334420892"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.1764600, 62.2468400]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tjørnuvík",
+        "name_zh": "特约尔努维克",
+        "category": "settlement",
+        "min_zoom": 0,
+        "description": "特约尔努维克，位于斯特勒姆岛最北端的村庄，法罗群岛重要的考古遗址所在地。",
+        "population": 65,
+        "elevation_m": 246,
+        "osm_id": "node/29023819"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.1491704, 62.2895086]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tjørnuvíkar kirkja",
+        "name_zh": "特约尔努维克教堂",
+        "category": "poi",
+        "min_zoom": 13,
+        "description": "特约尔努维克教堂，落成于 1937 年的法罗传统木结构教堂，以保留古老的无伴奏赞美诗传统 (Kingosang) 而闻名。",
+        "population": null,
+        "elevation_m": 15,
+        "osm_id": "way/44024351"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.1482300, 62.2892600]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hvalvík",
+        "name_zh": "Hvalvík",
+        "category": "settlement",
+        "min_zoom": 0,
+        "description": "克瓦尔维克，直译就是“鲸湾”，自驾前往萨克森的必经之路，萨克森之路的起点，以传统黑木教堂闻名。",
+        "population": 88,
+        "elevation_m": 170,
+        "osm_id": "node/29023754"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-7.0362975, 62.1870100]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tórshavn",
+        "name_zh": "托尔斯港",
+        "category": "settlement",
+        "min_zoom": 0,
+        "description": "托尔斯港，法罗群岛首府及最大城市，位于斯特勒姆岛南部东岸。",
+        "population": 13634,
+        "elevation_m": 24,
+        "osm_id": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.7715709, 62.0101396]
+      }
+    }
+  ]
+}

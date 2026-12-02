@@ -1,0 +1,111 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-4x3-1200.avif
+  alt: 从瀑布上俯瞰法罗群岛的古老村落萨克森 (Saksun)。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-4x3-2400.avif 2400w
+
+layout: article
+map: true
+categories: posts
+date: 2025-07-01 10:00:00 +0100
+last_modified_at: 2026-11-30 11:00:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 坐落在天然圆形剧场之中，俯瞰潮汐潟湖的古老孤村。
+description: 法罗群岛的古老村落萨克森 (Saksun) 指南攻略：群山环抱的潮汐泄湖和黑沙滩，草皮屋顶的教堂与古老农场，极致的孤村体验，热门的徒步路线。
+---
+= 法罗群岛的萨克森 (Saksun): 潟湖、教堂、农场和徒步
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/
+
+位于法罗群岛斯特勒姆岛（Streymoy）西北海岸的萨克森 (Saksun) 是一座世外桃源般的村落，坐落在被群山与瀑布环抱的山谷中。这里以随潮汐变化的潟湖、带有草皮屋顶的古老农舍和白色教堂而闻名。萨克森到邻村特约尔努维克 (Tjørnuvík) 之间的徒步路线是法罗群岛最具标志性的山地穿越路线之一。
+
+[#tidal-lagoon-pollurin]
+== 潮汐潟湖
+
+萨克森的潟湖是法罗群岛唯一的潮汐潟湖。这里曾经是峡湾深入山谷形成的天然良港。十七世纪时，一场猛烈的风暴将巨量泥沙卷入了这片水域，将这里变成了潮汐潟湖。涨潮时，海水灌进来充满潟湖；落潮时，海水退去露出大片沙滩。
+
+实际上，萨克森古时候的名字就是“萨克斯港”，如今的名字是演化而来的现代拼写。
+
+.法罗群岛的古老村落萨克森 (Saksun) 在群山和瀑布环抱中俯瞰紧邻的潮汐潟湖。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-lagoon-pollurin-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-lagoon-pollurin-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-lagoon-pollurin-4x3-2400.avif 2400w"]
+
+注意到上面照片中潟湖边上的那座小屋了吗？在那座小屋周围，特别是小屋的背向潟湖的那一面，有着经典的大片机位。大西洋、潟湖、黑沙滩、群山、瀑布做背景，焦点是孤独的传统草顶黑木屋。可惜的是，我们在离开后才在照片中找到这间小屋。
+
+[#saksun-church]
+== 萨克森教堂
+
+萨克森教堂（Saksunar Kirkja）矗立在俯瞰潟湖的台地之上，低矮的白色石墙、法罗传统草皮屋顶搭配小巧的白色钟楼。萨克森村常常被形容为“天然的圆形剧场”，剧场的中心布景就是萨克森教堂。
+
+在 1858 年之前，萨克森村还没有教堂。居民必须翻山越岭，徒步前往邻村特约尔努维克 (Tjørnuvík) 做礼拜。直到 1855 年，特约尔努维克的邻村建起了新教堂，特约尔努维克也被划到了邻村的教区。于是，年久失修的特约尔努维克教堂被送给了萨克森。村民们将教堂拆解，肩扛手抬穿越山脊运到萨克森。利用旧教堂的木料和古老陈设，加上当地的石材，建起了萨克森教堂。
+
+.萨克森教堂。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-church-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-church-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-church-4x3-2400.avif 2400w"]
+
+[#duvugardar]
+== 农场博物馆
+
+萨克森村里几栋散落的草顶农舍是古老的 Dúvugarðar 农场的一部分。农场的历史可以追溯到 17 世纪，如今是以牧羊为主的牧场，兼作露天民俗博物馆。
+
+.法罗群岛萨克森村中的 Dúvugarðar 农场。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-duvugardar-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-duvugardar-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-duvugardar-4x3-2400.avif 2400w"]
+
+露天博物馆只在夏季向游客开放，门票是 150 丹麦克朗，无需预约。
+
+.法罗群岛萨克森村 Dúvugarðar 农场的传统草顶农舍。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-duvugardar-turf-roof-houses-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-duvugardar-turf-roof-houses-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-duvugardar-turf-roof-houses-4x3-2400.avif 2400w"]
+
+[#gonguturur-ut-a-lonna]
+== 潟湖和黑沙滩徒步
+
+在海水退潮时，沿着萨克森山谷底部潮汐潟湖边缘的步道，可以一直走到大西洋岸边的黑沙滩。
+
+这条徒步路线单程大约 1 公里，往返需要 1 小时左右，地形平坦，是热门的休闲徒步路线。它的法罗语名字 Gongutúrur út á Lónna 字面意思就是“去往潟湖的徒步”。
+
+萨克森的潟湖步道在村子南侧的山脚下，与教堂隔着一条小溪。小溪的水来自村子前方的一片很小的湖，名字就叫萨克森湖 (Saksunarvatn)。自驾前往萨克森时，在湖的尽头向右跨过小溪就是前往萨克森教堂和历史农场，左转就可以前往潟湖徒步路线的起点。
+
+.法罗群岛萨克森村的信息板。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-information-board-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-information-board-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-information-board-4x3-2400.avif 2400w"]
+
+**注意：**萨克森潟湖是潮汐潟湖。只有退潮时，步道和沙滩才会露出水面。涨潮时，海水会涌进潟湖，在很短的时间内完全淹没步道。建议在低潮前后的一两个小时之间徒步，低潮前一小时出发，涨潮前原路返回。步道的前半段是碎石路，后半段是沙滩。通常在起点的信息板中，可以找到潮汐时间表，也可以通过 https://weather.fo/location/saksun[weather.fo] 在线查询。
+
+[#gonguturur-saksun-tjornuvik]
+== 萨克松至特约尔努维克徒步路线
+
+从萨克松到邻村特约尔努维克的徒步路线 (Gongutúrur Saksun - Tjørnuvík) 是法罗群岛最经典的山地徒步穿越路线之一。单程约 6.4 公里，需要大约 2 小时。历史悠久的山间古道将两座偏远但绝美的沿海村庄连接起来。这条古道也正是 1858 年萨克森村民将特约尔努维克旧教堂拆解、肩扛手抬翻越山脊运回萨克森的同一条古道。
+
+.法罗群岛萨克松至特约尔努维克徒步路线 (Gongutúrur Saksun - Tjørnuvík) 信息牌。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-gonguturur-saksun-tjornuvik-trailhead-sign-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-gonguturur-saksun-tjornuvik-trailhead-sign-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-gonguturur-saksun-tjornuvik-trailhead-sign-4x3-2400.avif 2400w"]
+
+徒步路线在萨克森一端的起点就在 Dúvugarðar 农场入口处。沿着农场的石墙外围逆时针绕行上山。跨过农场上方最大的瀑布 (Skipáfossur) 之后，就正式进入萨克松至特约尔努维克的古道。如果你买了 Dúvugarðar 农场的门票，也可以直接穿过农场来到瀑布旁的步道。随后，跟着传统石堆路标向上来到山脊，翻越海拔 522 米的特约尔努维克山口 (Tjørnuvíksskarð) 之后，一路向下直到特约尔努维克的黑沙滩。
+
+沿着萨克松至特约尔努维克的古道，上山时可以回望萨克森的潟湖、教堂、草顶小屋和农场；下山时，大西洋和法罗群岛的地标之一、著名的巨人与女巫 (Risin og Kellingin) 海蚀柱就在视野正前方。
+
+萨克松至特约尔努维克的徒步路线整体上难度中等，真正的难度在于交通。萨克松这里完全没有公共交通，而路线的另一端特约尔努维克那里的公共交通也非常有限。正因为这个原因，大多数人会选择原路徒步返回起点。
+
+值得一提的是，萨克松和特约尔努维克之间的土地多数为私人领地，同时为了保护当地的鸟类和羊群，**禁飞无人机**。此外，每年 11 月和 12 月是当地野兔狩猎季节，官方不建议在此期间走萨克森至特约尔努维克的徒步路线。
+
+即便不想翻山越岭走到邻村去，农场上方的瀑布拥有极佳的俯瞰萨克森的视角。我们还在这里撞见了法罗群岛羊和法罗群岛的国鸟蛎鹬两大“本土明星”同框。
+
+.法罗群岛羊和国鸟蛎鹬。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-sheep-oystercatcher-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-sheep-oystercatcher-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-saksun/faroe-islands-saksun-sheep-oystercatcher-4x3-2400.avif 2400w"]
+
+[#getting-to-saksun]
+== 如何前往萨克森
+
+从首都托尔斯港出发西北, 在一个叫**克瓦尔维克** (Hvalvík) 的村庄那里左转到 53 号公路上，行驶到尽头就是萨克森了。
+
+法罗语 Hvalvík 由 _hval_ + _vík_ 两部分构成。前者意思是“鲸”，如果你有兴趣尝尝法罗群岛的鲸肉，可以记住这个词。后缀 _-vík_ 在法罗群岛地名中很常见，指的是“小海湾”。所以 _Hvalvík_ 直译就是“鲸湾”。鲸湾村教堂是法罗群岛最古老的传统黑木教堂，建于 1829 年。
+
+鲸湾村到萨克森村之间的公路是 53 号公路，也叫 Hvalvíkvegur 公路。其中，后缀 _-vegur_ 就是“路”的意思，所以 _Hvalvíkvegur_ 直译就是“鲸湾路”。
+
+鲸湾路是法罗群岛旅游观光公路中的一条，别称“萨克松之路”。萨克松之路穿过狭长的山谷，沿途极其僻静，但风景秀丽。不过这条路大部分路段都很狭窄，只有一条车道。开车时请留意路边带有蓝色“M”标志的会车避让区，遇到对向来车需提前驶进避让区避让。
+
+++++
+{% include map-pois.html source="faroe-islands-saksun-pois" %}
+++++
