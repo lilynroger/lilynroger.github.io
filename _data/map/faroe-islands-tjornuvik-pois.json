@@ -1,0 +1,158 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saksun",
+        "name_zh": "萨克森",
+        "category": "settlement",
+        "min_zoom": 0,
+        "description": "萨克森，法罗群岛斯特勒姆岛西北岸的村庄，以潮汐潟湖、黑沙滩和草顶教堂闻名。",
+        "population": 11,
+        "elevation_m": 197,
+        "osm_id": "node/559626795"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1712467,
+          62.2442303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tjørnuvík",
+        "name_zh": "特约尔努维克",
+        "category": "settlement",
+        "min_zoom": 0,
+        "description": "特约尔努维克，位于斯特勒姆岛最北端的村庄，法罗群岛重要的考古遗址所在地。",
+        "population": 65,
+        "elevation_m": 246,
+        "osm_id": "node/29023819"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1491704,
+          62.2895086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fossá",
+        "name_zh": "福萨瀑布",
+        "category": "waterfall",
+        "min_zoom": 0,
+        "description": "福萨瀑布，法罗群岛落差最大的瀑布（总高约140米），位于斯特勒姆岛北部，分两级倾泻入海。",
+        "height_m": 140,
+        "osm_id": "node/7814765874"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.07753,
+          62.25109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Risin og Kellingin",
+        "name_zh": "巨人与女巫海蚀柱",
+        "category": "sea_stack",
+        "min_zoom": 0,
+        "description": "巨人与女巫海蚀柱，矗立在东岛（Eysturoy）最北端海崖外的两座著名玄武岩海蚀柱，高约 69 至 71 米。",
+        "elevation_m": 71,
+        "osm_id": "relation/18379235"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1032189,
+          62.3234961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1496880,
+          62.2894616
+        ]
+      },
+      "properties": {
+        "name": "Tjørnuvík - Saksun",
+        "name_zh": "特约尔努维克 - 萨克松徒步起点",
+        "description": "特约尔努维克 - 萨克松 (Tjørnuvík - Saksun) 徒步起点位于特约尔努维克村主路尽头，设有路线信息牌。"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1851294,
+          62.2731294
+        ]
+      },
+      "properties": {
+        "name": "Tjørnuvíksskarð",
+        "name_zh": "特约尔努维克山口",
+        "description": "特约尔努维克山口，连接特约尔努维克与萨克松两座村庄的高山垭口，海拔约 522 米。这里也是脱离主步道向西前往米林古尔峰 (Mýlingur) 悬崖观景点的分岔点。"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.2204634,
+          62.2806453
+        ]
+      },
+      "properties": {
+        "name": "Mýlingur Viewpoint",
+        "name_zh": "米林古尔峰观景点",
+        "description": "在米林古尔峰 (Mýlingur) 以南山脊上的天然高地，海拔约 600 米。从这里向北看过去，前方最突出的尖角是海拔 623 米的 Snubburnar 主峰，更远处的岬角才是海拔 564 米的 Mýlingur 峰。"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.2179338,
+          62.2966158
+        ]
+      },
+      "properties": {
+        "name": "Mýlingur",
+        "name_zh": "米林古尔峰",
+        "description": "米林古尔峰 (Mýlingur) 是斯特勒姆岛西北端海拔 564 米的著名山峰。北面是巨大的锥形岬角，西面是直插北大西洋的玄武岩绝壁，东面是平缓的绿茵草坡。"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9985408,
+          62.2070435
+        ]
+      },
+      "properties": {
+        "name": "Skúlin við Streymin",
+        "name_zh": "斯特雷明学校站",
+        "description": "斯特雷明学校站 (Skúlin við Streymin) 位于斯特雷明大桥跨海大桥 (Brúgvin um Streymin) 东侧桥头学校旁。作为奥伊拉巴基 (Oyrarbakki) 的公交枢纽，是托尔斯港始发的 400 路与前往特约尔努维克的 202 路公交车的核心换乘站。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-4x3-1200.avif
+  alt: 法罗群岛的维京古村特约尔努维克 (Tjørnuvík)。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-4x3-2400.avif 2400w
+
+layout: article
+map: true
+categories: posts
+date: 2025-07-01 13:00:00 +0100
+last_modified_at: 2026-12-07 09:00:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 法罗群岛最美村落系列
+description: 探秘法罗群岛特约尔努维克(Tjørnuvík)，打卡黑沙滩和“巨人与女巫”海蚀柱，体验冷水冲浪和萨克森(Saksun)山脊徒步，附自驾和摄影攻略。
+---
+= 法罗群岛的特约尔努维克 (Tjørnuvík): 冲浪、徒步、巨人与女巫
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/
+
+特约尔努维克 (Tjørnuvík) 是法罗群岛最古老的村落之一，位于主岛**斯特勒姆岛** (Streymoy) 的最北端。三面环山的彩色木屋深藏在狭长的海湾尽头，与远处著名的“巨人与女巫”海蚀柱隔海相望，构成了极具层次感的全景图画。
+
+如果你是徒步爱好者，特约尔努维克与邻村萨克森 (Saksun) 之间的经典徒步山脊穿越路线上，有着俯瞰古村全景画面的的最佳机位。如果你恰好还是冲浪爱好者，这里也是法罗群岛冷水冲浪的核心基地。
+
+[#viking-village]
+== 维京古村
+
+大约公元 1000 年左右，在第一批维京人来到法罗群岛时，特约尔努维克就成为了维京定居点。如今这里有几十座传统小屋，集中在山谷的一侧，生活着大约四五十名常住居民。
+
+村子中心的醒目建筑是建于 1936 的特约尔努维克教堂。白色木板外墙，红色的铁皮屋顶，上面还有一座小巧的白色钟塔，配有红色尖顶和十字架，经典的法罗群岛乡村教堂风格。值得一提的是，这座教堂建筑并不是最初的那一座。在 19 世纪中叶，旧的特约尔努维克教堂被拆除，送给了大山另一边的邻村萨克森。村民们将建筑构件和古老陈设肩扛手抬穿越山脊运到萨克森，加上当地的石材，建起了著名的萨克森教堂。
+
+在村口有一家季节性的小咖啡馆，名字叫索尔娅咖啡馆 (Café Sólja)。其中法罗语 _Sólja_ 的字面意思是“小太阳”，指的是一种夏季法罗群岛随处可见的黄色杯状小野花，中文叫毛茛 (gèn)，是法罗群岛的国花。索尔娅咖啡馆只在旅游旺季开放，通常是 5 月到 9 月，周一休息。
+
+.法罗群岛特约尔努维克 (Tjørnuvík) 的小咖啡馆 (Café Sólja)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-cafe-solja-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-cafe-solja-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-cafe-solja-4x3-2400.avif 2400w"]
+
+[#risin-og-kellingin]
+== 巨人与女巫
+
+“巨人与女巫” (Risin og Kellingin) 是耸立在法罗群岛东岛 (Eysturoy) 最北端海面上的两座玄武岩海蚀柱，是法罗群岛最具标志性的自然景观之一。其中，离岸较远的是“巨人”，高约 71 米，更粗壮；靠近悬崖的是“女巫”，高约 69 米，底部因海浪侵蚀形成拱门，神似双腿。
+
+在法罗群岛的神话传说中，远古时期，冰岛打算把法罗群岛搬到自己身边，于是派巨人 (Risin) 和他的妻子 (Kellingin) 去把群岛搬到北方。他们来到东岛的北端，女巫将绳索绑在大山上，巨人在海中死命拖拽。两人因过于专注而忘记了时间，当黎明到来时，害怕白昼的巨人们慌忙在海里会合，准备返回冰岛。可是太晚了，太阳升起，他们被阳光化作了两座石柱。
+
+特约尔努维克拥有欣赏巨人与女巫海蚀柱的最佳视角之一。村前的黑沙滩可以平视海峡对岸的海蚀柱；村后的山上，更有集齐了村落、海湾和海蚀柱的全景画面。
+
+.从法罗群岛特约尔努维克 (Tjørnuvík) 眺望“巨人与女巫”海蚀柱 (Risin og Kellingin)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-risin-og-kellingin-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-risin-og-kellingin-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-risin-og-kellingin-4x3-2400.avif 2400w"]
+
+[#black-sand-beach-surf]
+== 黑沙滩和冲浪
+
+法罗群岛孤悬在大西洋之中的峡湾地貌很难形成沙滩，以至于 18 个岛，长达 1100 多公里的海岸线上，称得上沙滩的地方却屈指可数。其中最知名的当属特约尔努维克村的火山黑沙滩。
+
+平坦的沙滩，深凹的海湾，三面环山这些优异的天然条件，使得特约尔努维克成为法罗群岛的核心冲浪基地。每年的 8 月到 10 月间是这里最佳的冷水冲浪季节。村口还有一间当地冲浪向导机构 (Faroe Islands Surf Guide) 设在黑沙滩旁的冲浪小屋。
+
+.从法罗群岛特约尔努维克 (Tjørnuvík) 的冲浪小屋。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-surf-shack-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-surf-shack-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-surf-shack-4x3-2400.avif 2400w"]
+
+[#hike-to-saksun]
+== 徒步到萨克松
+
+特约尔努维克和大山另一边的邻村萨克松之间的山路 (Tjørnuvík - Saksun) 是法罗群岛最经典的徒步穿越路线之一。单程约 6.4 公里，需要大约 2 小时。山间古道将两座偏远但绝美的秘境孤村连接起来。这条古道也正是 1858 年村民将特约尔努维克旧教堂拆解、肩扛手抬运回萨克森时所走的同一条山路。
+
+从村子的公交车站和公共停车场出发，过桥直行，经过教堂，穿过村子走到尽头，就是徒步的起点了。这里设有徒步路线信息板。沿着步道一直爬上海拔 522 米的特约尔努维克山口 (Tjørnuvíksskarð)，这里有一座巨大的石堆路标，不会走错的。翻越山口之后，一路向下就可以到萨克森村了。村里修有围墙的农场是 Dúvugarðar 农场，私人土地，兼作露天民俗博物馆。不想买门票的话，可以沿着石墙绕行到谷底。
+
+.法罗群岛的萨克森村 (Saksun)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-saksun-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-saksun-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-saksun-4x3-2400.avif 2400w"]
+
+特约尔努维克到萨克松的徒步整体上是中等难度的，但是萨克松一端完全没有公共交通，所以，大多数人会选择原路徒步返回，对体力是有一定要求的。萨克松和特约尔努维克之间的土地多数是私人领地，同时为了保护当地的鸟类和羊群，当地人对无人机的容忍度极低。此外，每年 11 月和 12 月是当地野兔狩猎季节，当地又极易起雾，有发生意外的风险。官方不建议在此期间走萨克森至特约尔努维克的徒步路线。
+
+即便不想翻山越岭走到邻村去，特约尔努维克上方的半山腰拥有极佳的视角，是拍摄全景的最佳机位。
+
+[#hike-to-mylingur-viewpoint]
+== 徒步到米林古尔峰观景点
+
+米林古尔峰 (Mýlingur) 是斯特勒姆岛西北端海拔 564 米的著名山峰。北面是巨大的锥形岬角，西面是直插北大西洋的玄武岩绝壁，东面是平缓的绿茵草坡。前往米林古尔峰观景点的徒步路线是一条非常小众的路线。
+
+在特约尔努维克山口之上，离开前往萨克森的徒步路线，向西偏北方向徒步大约 2 公里可以到达米林古尔峰以南山脊上的一处天然高地，海拔约 600 米。从这里向北看过去，前方最突出的巨大尖角是海拔 623 米的 Snubburnar 主峰，而远处的岬角就是海拔 564 米的 Mýlingur 峰。像不像意大利多洛米蒂的刀锋山 (Seceda)？
+
+.远眺 Snubburnar 峰（突出的巨大尖角）和 Mýlingur 峰（露出了一个小尖角）。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-mylingur-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-mylingur-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-mylingur-4x3-2400.avif 2400w"]
+
+从这个观景点看过去，最高的 Snubburnar 主峰才是主角，为什么这里却叫 Mýlingur 峰观景点呢？据说是因为自古以来后者的名气就更大。航海者从北面经过时看到的是 Mýlingur 北侧巨大的锥形峭壁，极具辨识度，是一座天然的航海地标。于是，这一整片岬角就被笼统地叫做 Mýlingur 了。
+
+一定要注意的是，这条路线极易起雾，几分钟之内能见度就会降到只有几米。因为前往观景点的后半段完全是野路，没有路标，靠近悬崖，地面又常年湿滑，大雾中很可能迷路而发生危险。**一定要带上离线地图**。
+
+[#hay-season]
+== 干草季
+
+每年的 6 月和 7 月间，是特约尔努维克的干草季 (Hay Season)。这是当地村民收割牧草并晾晒以作为羊群冬季饲料的传统农牧时节。在这期间，务必走在道路或者步道上，不要进入村落围栏内的草地上。
+
+.特约尔努维克的干草季。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-hay-season-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-hay-season-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-hay-season-4x3-2400.avif 2400w"]
+
+[#getting-to-tjornuvik]
+== 如何前往特约尔努维克
+
+推荐**自驾**前往特约尔努维克。从首都托尔斯港开车一路向北到特约尔努维克需要大约 1 小时。路上还可以顺路看看法罗群岛最高的瀑布福萨瀑布 (Fossá)。
+
+.法罗群岛的福萨瀑布 (Fossá)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-fossa-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-fossa-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-fossa-4x3-2400.avif 2400w"]
+
+除了首都托尔斯港外，法罗群岛其他地方极少看到红绿灯，特约尔努维克这里就有一个。经过福萨瀑布之后的最后一段悬崖公路是单车道，设置了单向交替放行的红绿灯，红灯等待时间大约 5 分钟。
+
+.前往特约尔努维克的红绿灯。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-traffic-light-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-traffic-light-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-tjornuvik/faroe-islands-tjornuvik-traffic-light-4x3-2400.avif 2400w"]
+
+特约尔努维克的公共停车场就在村口，车位不多。我们离开的时候，发现已经有两辆车排队等着我们的车位了。
+
+特约尔努维克的公共停车场也是公交车停靠的地方。在无法自驾的时候，乘坐公交车前往特约尔努维克是可行的。从托尔斯港出发乘坐开往克拉克斯维克方向的 400 路公交车 (https://www.ssl.fo/en/timetable/bus/400-klaksvik-torshavn[400 Tórshavn - Klaksvík])，到奥伊拉巴基 (Oyrarbakki) 的斯特雷明学校站 (Skúlin við Streymin) 站下车。这里是公交车枢纽站，前往主岛和东岛北部的几个小村子的公交车都是在这里换乘，包括前往特约尔努维克的 202 路公交车 (https://www.ssl.fo/en/timetable/bus/202-oyrarbakki-tjoernuvik[202 Oyrarbakki – Tjørnuvík])。
+
+公交车的最大问题是行程规划不易。前往特约尔努维克的 202 路的班次很少，而且只在工作日才有，周六日没有。其次，法罗群岛的公交车不便宜，托尔斯港到特约尔努维克往返加换乘一共需要四张票，一个人就要 160 丹麦克朗。
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="faroe-islands-tjornuvik-pois" %}
+++++
