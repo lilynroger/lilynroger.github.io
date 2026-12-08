@@ -1,0 +1,171 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eiðis kirkja",
+        "description": "埃伊教堂，位于法罗群岛东岛（Eysturoy）埃伊村中心的石砌路德宗教堂，建于 1881 年。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.09111,
+          62.29925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eiði Camping",
+        "description": "埃伊房车与帐篷营地，紧邻北大西洋悬崖海岸，由被誉为“世界最美”的旧海边足球场改造而成。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.08350,
+          62.30610
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9985408,
+          62.2070435
+        ]
+      },
+      "properties": {
+        "name": "Skúlin við Streymin",
+        "name_zh": "斯特雷明学校站",
+        "description": "斯特雷明学校站 (Skúlin við Streymin) 位于斯特雷明大桥跨海大桥 (Brúgvin um Streymin) 东侧桥头学校旁。作为奥伊拉巴基 (Oyrarbakki) 的公交枢纽，是托尔斯港始发的 400 路与前往埃伊的 200 路公交车的核心换乘站。"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Risin og Kellingin Viewpoint",
+        "description": "巨人与女巫观景点，位于埃伊与富宁古尔 (Funningur) 之间的高山垭口公路旁，有停车区，海拔 392 米。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0566642,
+          62.3038740
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "relation/8453808",
+      "properties": {
+        "name": "Niðara Vatn",
+        "description": "法罗群岛东岛 (Eysturoy) 埃伊村 (Eiði) 内的一个小型淡水湖，法罗语字面意思是“下湖”。环湖步道全程约 2 公里，非常适合散步、观鸟。",
+        "natural": "water",
+        "water": "lake",
+        "area_km2": 0.375,
+        "perimeter_m": 4269,
+        "osm_url": "https://www.openstreetmap.org/relation/8453808"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.08758,
+          62.30439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Risin og Kellingin",
+        "category": "自然奇观",
+        "description": "巨人与女巫，耸立在埃伊村 (Eiði) 北端大西洋海面上的两座玄武岩海蚀柱，是法罗群岛最具标志性的自然景观之一。其中，离岸较远的是巨人，高约 71 米，更粗壮；靠近悬崖的是女巫，高约 69 米，底部因海浪侵蚀形成拱门，神似双腿。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1032189,
+          62.3234961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Slættaratindur Trailhead",
+        "trail": "Slættaratindur",
+        "point_type": "start",
+        "description": "法罗群岛最高峰 Slættaratindur 徒步路线起点及停车场，位于 Eiði 与 Funningur 之间的 Eiðisskarð 垭口。",
+        "elevation_m": 392,
+        "region": "Eysturoy, Faroe Islands",
+        "plus_code": "9PCP7XPV+799"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.006595,
+          62.285589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Slættaratindur",
+        "trail": "Slættaratindur",
+        "point_type": "end",
+        "description": "斯莱塔拉峰，或直译为平顶峰，法罗群岛最高峰，海拔 880 米，天气晴朗时可俯瞰全部 18 座岛屿。",
+        "elevation_m": 880,
+        "region": "Eysturoy, Faroe Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0132000,
+          62.2967170
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eiðiskollur Trailhead",
+        "trail": "Eiðiskollur",
+        "point_type": "start",
+        "description": "埃伊村的 Eiðiskollur 悬崖徒步路线起点，位于埃伊村西北角 Mainifløta 路尽头的掉头区。这里有 Eiðiskollur 徒步路线的信息板。",
+        "elevation_m": 45,
+        "region": "Eiði, Eysturoy, Faroe Islands",
+        "plus_code": "9PCP7WX2+R9V"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.0980686,
+          62.3020907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eiðiskollur",
+        "trail": "Eiðiskollur",
+        "point_type": "end",
+        "description": "悬崖最高点，海拔 352 米，可俯瞰北大西洋以及著名的巨人与女巫海蚀柱 (Risin og Kellingin)。这里也是 Eiðiskollur 徒步路线的终点。",
+        "elevation_m": 352,
+        "region": "Eiði, Eysturoy, Faroe Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1033000,
+          62.3189330
+        ]
+      }
+    }
+  ]
+}

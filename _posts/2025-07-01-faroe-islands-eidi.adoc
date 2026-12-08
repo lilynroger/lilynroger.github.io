@@ -1,0 +1,109 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-4x3-1200.avif
+  alt: 法罗群岛的埃伊 (Eiði)。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-4x3-2400.avif 2400w
+
+layout: article
+map: true
+categories: posts
+date: 2025-07-01 15:00:00 +0100
+last_modified_at: 2026-12-08 22:30:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 法罗群岛最美村落系列
+description: 法罗群岛埃伊村(Eiði)深度攻略：海边足球场和巨人与女巫海蚀柱，徒步Eiðiskollur悬崖和Slættaratindur最高峰，附交通与摄影指南。
+---
+= 法罗群岛的埃伊 (Eiði): 海边足球场、巨人与女巫、徒步
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/
+
+埃伊 (Eiði) 是法罗群岛东岛 (Eysturoy) 最西北端的一个古老维京渔村。这里拥有曾被誉为“世界最美”的海边足球场和最具标志性的“巨人与女巫”海蚀柱，是游客必打卡的法罗群岛村落之一。
+
+toc::[]
+
+早在公元 9 世纪维京人殖民时期，这里就成为定居点了。如今这里有大约 700 名常住人口，设施完善，甚至还有本地的足球俱乐部，是法罗群岛为数不多的“热闹大村子”之一。
+
+埃伊村的法罗语名字 Eiði 字面意思是“地峡”，指连接两块陆地的狭长地形。埃伊村的西边是 Eiðiskollur 海岬山，而东边就是法罗群岛最高峰 Slættaratindur 峰所在的山群。如果你是徒步爱好者，前往 Eiðiskollur 悬崖和登顶 Slættaratindur 峰都是非常热门的徒步。
+
+[#football-pitch]
+== 世界最美海边足球场
+
+在埃伊村的北边，是一个淡水湖，湖岸和大西洋之间只隔着一条狭窄的卵石滩。这里坐落着著名的“世界尽头”海边足球场。
+
+在 1993 年之前，当地足球俱乐部的主场就是这片球场。因为直面狂野的北大西洋，如果顺风，门将一脚能把球送进对方球门；赶上顶风，球又会被吹回自家半场。更要命的是，球会经常随风直接飞进大西洋。每逢正式比赛，主队都需要专门安排一个人在海上划着小船待命，一旦有球落水，立刻划船过去把球捞回来。
+
+如今，俱乐部的主场已经迁到了别的球场。这片旧球场改成了房车与帐篷露营地 (Eiði Camping)。尽管房车让球场少了些世界尽头的感觉，但这里仍然是无数摄影师争先打卡的地方。西边 Eiðiskollur 的半山腰拥有极佳的视角，可以俯瞰嵌在湖海和高山之间的足球场。东边半山腰的盘山公路边也可以拍到足球场，不过不完整，而且停车不便。
+
+.法罗群岛埃伊 (Eiði) 村曾被称为“世界最美”的旧足球场如今是房车营地。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-football-pitch-camping-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-football-pitch-camping-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-football-pitch-camping-4x3-2400.avif 2400w"]
+
+从村里出发，沿着环湖步道，也可以走到海边的营地。这里也是当地人的休闲去处，非常适合散步、观鸟。
+
+.法罗群岛埃伊 (Eiði) 村的下湖 (Niðara Vatn)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-eidisvatn-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-eidisvatn-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-eidisvatn-4x3-2400.avif 2400w"]
+
+[#risin-og-kellingin]
+== 巨人与女巫
+
+巨人与女巫 (Risin og Kellingin) 是埃伊村 Eiðiskollur 悬崖北方海面上的两座玄武岩海蚀柱，是法罗群岛最具标志性的自然景观之一。其中，离岸较远的是“巨人”，高约 71 米，更粗壮；靠近悬崖的是“女巫”，高约 69 米，底部因海浪侵蚀形成拱门，神似双腿。
+
+在法罗群岛的神话传说中，远古时期，冰岛打算把法罗群岛搬到自己身边，于是派巨人 (Risin) 和他的妻子 (Kellingin) 去把群岛搬到北方。他们来到东岛的北端，女巫将绳索绑在大山上，巨人在海中死命拖拽。两人因过于专注而忘记了时间，当黎明到来时，害怕白昼的巨人们慌忙在海里会合，准备返回冰岛。可是太晚了，太阳升起，他们被阳光化作了两座石柱。
+
+埃伊村拥有两处拍摄巨人与女巫海蚀柱的最佳机位，分别是通往最高峰的盘山公路上的观景点，和 Eiðiskollur 悬崖的制高点。
+
+从埃伊村出发，向东通往最高峰 Slættaratindur 的盘山公路是法罗群岛的旅游公路之一，被称为“埃伊垭口之路” (Um Eiðisskarð)。在垭口之上，有一个路侧的小停车场，是巨人与女巫海蚀柱的观景点。
+
+.法罗群岛埃伊 (Eiði) 村埃伊垭口上的“巨人与女巫”海蚀柱观景点。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-risin-og-kellingin-sheep-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-risin-og-kellingin-sheep-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-risin-og-kellingin-sheep-4x3-2400.avif 2400w"]
+
+另一个拍摄机位是 Eiðiskollur 的北侧悬崖顶端，从高空俯瞰悬崖正下方的两座海蚀柱，视觉冲击极强。这个机位需要徒步前往。
+
+[#hike-eidiskollur]
+== 徒步 Eiðiskollur 悬崖
+
+法罗语 Eiðiskollur 由两部分构成。前面的 _Eiðis-_ 的意思是“地峡的”；后面的 _-kollur_ 意思是“圆形的山顶”，在法罗群岛的地名中指的是“带有陡峭海崖的海岬山峰”。两者合起来就是“地峡的海岬山峰”。法罗语发音大体上是“埃伊斯科德勒”，其中双写的 _ll_ 发 [dl] 的音。
+
+埃伊村的 Eiðiskollur 海拔 352 米，徒步到山顶尽头的悬崖往返距离大约 2.5 公里，需要 1.5 小时左右。徒步路线的起点在埃伊村西北角 Mainifløta 路尽头的掉头区。这里有 Eiðiskollur 徒步路线的信息板。
+
+.法罗群岛埃伊 (Eiði) 村的 Eiðiskollur 徒步起点信息板。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-eidiskollur-trailhead-sign-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-eidiskollur-trailhead-sign-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-eidiskollur-trailhead-sign-4x3-2400.avif 2400w"]
+
+[#hike-slattaratindur]
+== 徒步 Slættaratindur 峰
+
+埃伊村东边山群中的 Slættaratindur 峰是法罗群岛的最高峰，海拔 880 米。这个名字的字面意思是“平顶峰”，因为它的山顶是一大片平整宽阔的天然岩石平台。天气晴朗的时候，在山顶可俯瞰整个法罗群岛的全景。最高峰的光环加上难度不高，吸引了许多徒步爱好者来打卡，使这里成为法罗群岛最热门的徒步路线之一。
+
+徒步的起点位于埃伊垭口 (Eiðisskarð) 之上，就在经过巨人与女巫观景点之后不远，这里有一处小型的路边停车场。徒步往返距离大约 4 公里，累计爬升约 488 米，通常需要 2 到 3 小时。
+
+这个徒步路线的最大问题是贵。徒步路线穿过私有土地，是当地人世代维护的牧场。从 2023 年开始，地主开始收取进山费，每人 200 丹麦克朗。可以在起点处扫码支付，或者在他们的官方网站 https://slattaratindur.fo/[slattaratindur.fo] 在线支付。
+
+[#getting-to-eidi]
+== 如何前往埃伊
+
+**推荐自驾**前往埃伊村。从首都托尔斯港开车一路向北，经连接主岛和东岛的跨海大桥 (Brúgvin um Streymin) 后，继续向北就可以直达埃伊村。这条路线需要大约 1 小时，全程免费。
+
+此外，也可以穿过东岛海底隧道 (Eysturoyartunnilin) 之后北上。这个路线用时略少，但是需要缴纳不菲的海底隧道通行费，没有必要。
+
+埃伊村停车还是比较方便的，有好几处停车场，最方便的地方就是村口的埃伊教堂 (Eiðis kirkja)。
+
+.法罗群岛埃伊村 (Eiði) 的教堂 (Eiðis kirkja)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-church-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-church-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-eidi/faroe-islands-eidi-church-4x3-2400.avif 2400w"]
+
+如果不能自驾，乘坐公交车前往埃伊村也是可行的。从托尔斯港出发乘坐开往克拉克斯维克方向的 400 路公交车 (https://www.ssl.fo/en/timetable/bus/400-klaksvik-torshavn[400 Tórshavn - Klaksvík])，到奥伊拉巴基 (Oyrarbakki) 的斯特雷明学校站 (Skúlin við Streymin) 站下车。这里是公交车枢纽站，前往主岛和东岛北部的几个小村子的公交车都是在这里换乘，包括前往埃伊村的 200 路小巴 (https://www.ssl.fo/en/timetable/bus/200-oyrarbakki-eidi[200 Oyrarbakki - Eiði])。
+
+坐公交车要花费时间比较多，全程加上等车约需 1.5 至 2 小时。更大的问题是行程规划不易。前往埃伊村的 200 路的班次很少，而且只在工作日才有，周六日没有。其次，法罗群岛的公交车不便宜，托尔斯港到埃伊村换乘加往返一共要买四张车票，一个人就要总共 160 丹麦克朗。
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="faroe-islands-eidi-pois" %}
+++++
