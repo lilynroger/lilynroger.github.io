@@ -1,0 +1,228 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "停车场",
+        "osm_tags": "amenity=parking",
+        "description": "紧邻海蚀峡谷和 Gjáarkaffi 咖啡馆的停车场。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9443069,
+          62.3257751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mary's Bænk",
+        "osm_id": "node/5651140921",
+        "osm_tags": "amenity=bench",
+        "description": "玛丽的长椅，在 2005 年丹麦王储妃玛丽（现任王后）到访时放置并率先落座的纪念长椅，位于海蚀峡湾东南角高地，可蹲守对面崖壁上的海鹦。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.94151,
+          62.32666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "nidan á Barm",
+        "osm_id": "node/7839515452",
+        "osm_tags": "barrier=gate, toll=yes",
+        "description": "Gjógv 村山肩徒步的起点，需投币或者转账支付步道维护费。由此沿海岸悬崖向西北方向可以登上山肩草坡上的观景点 (Barmur)。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9407617,
+          62.3279519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Barmur",
+        "osm_tags": "tourism=viewpoint",
+        "description": "山肩草坡之上的悬崖观景点，也是 Gjógv 村的山肩徒步 (nidan á Barm) 的官方终点。这里可以俯瞰 Gjógv 村庄。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9532856,
+          62.3317832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fjallið",
+        "osm_id": "node/1904629679",
+        "osm_tags": "ele=469, natural=peak",
+        "description": "字面意思就是“那座山”，紧邻 Gjógv 西偏北方向的山峰，海拔 469 米。向东可以俯瞰 Gjógv 村庄，向西可以俯瞰 Ambadalur 山谷。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9702314,
+          62.3304257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Búgvin",
+        "osm_id": "node/11186737419",
+        "osm_tags": "ele=188, natural=peak",
+        "description": "法罗群岛最高的独立海蚀柱，海拔 188 米。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9941711,
+          62.3374875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gjáarkaffi",
+        "osm_id": "node/4332484318",
+        "osm_tags": "amenity=cafe, name=Gjáarkaffi",
+        "description": "紧邻 Gjógv 峡湾与停车场的海景咖啡馆，提供咖啡、华夫饼等简餐，设有可观赏海景的户外野餐桌。",
+        "coordinate_precision": "exact_osm_node"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.94509,
+          62.32575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gjógvin",
+        "osm_id": "way/1202895214",
+        "osm_tags": "natural=bay, area=yes, name=Gjógvin",
+        "description": "长约 200 米的天然海蚀峡谷港口，村名 Gjógv 即源于此，斜坡步道上设有供渔船避浪上岸的牵引铁轨。",
+        "coordinate_precision": "exact_osm_way_centroid"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.94237,
+          62.32675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gjáarskarð - Hvíthamar - Skeggjanøv",
+        "osm_id": "node/9896933032",
+        "osm_tags": "amenity=parking",
+        "description": "峡谷垭口 (Gjáarskarð) 的路边小型停车场，是前往 Hvithamar 和 Skeggjanøv 两个观景点的徒步路线起点。三角形的小环线全程距离大约 1.5 公里，累计爬升约 115 米，用时 1 小时左右。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9703227,
+          62.2982259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hvíthamar",
+        "osm_id": "node/9926680527",
+        "osm_tags": "tourism=viewpoint",
+        "description": "观景点，这里可以俯瞰蜿蜒的 Funningsfjørður 峡湾，以及山脚下的 Funningur 村。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9637521,
+          62.2940247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Skeggjanøv",
+        "osm_id": "node/5651100117",
+        "osm_tags": "tourism=viewpoint",
+        "description": "山脊观景点，天气晴朗时，这里可以远眺法罗群岛最高峰 Slættaratindur 以及相邻的 Kalsoy 岛。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9615115,
+          62.2975936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9985408,
+          62.2070435
+        ]
+      },
+      "properties": {
+        "name": "Skúlin við Streymin",
+        "name_zh": "斯特雷明学校站",
+        "description": "斯特雷明学校站 (Skúlin við Streymin) 位于斯特雷明大桥跨海大桥 (Brúgvin um Streymin) 东侧桥头学校旁。作为奥伊拉巴基 (Oyrarbakki) 的公交枢纽，是托尔斯港始发的 400 路与前往主岛北端几个村落的小巴的核心换乘站。"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eiði",
+        "osm_id": "node/392519729",
+        "osm_tags": "place=village, name=Eiði",
+        "description": "位于东岛（Eysturoy）西北端的海岸村落，拥有面向北大西洋的海湾与足球场，也是通往山脊观景台远眺巨人与女巫海蚀柱（Risin og Kellingin）的门户。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.09196,
+          62.29931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Funningur",
+        "osm_id": "node/29023738",
+        "osm_tags": "place=village, name=Funningur",
+        "description": "坐落在 Funningsfjørður 峡湾深处山脚下的古老村落，拥有建于 1847 年的传统黑木草皮屋顶教堂。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9663444,
+          62.2870700
+        ]
+      }
+    }
+  ]
+}

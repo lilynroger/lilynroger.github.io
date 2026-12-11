@@ -1,0 +1,126 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-4x3-1200.avif
+  alt: 法罗群岛的传统渔村杰格夫 (Gjógv)。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-4x3-2400.avif 2400w
+
+layout: article
+map: true
+categories: posts
+date: 2025-07-01 16:45:00 +0100
+last_modified_at: 2026-12-11 13:00:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 法罗群岛最美村落系列
+description: 法罗群岛杰格夫(Gjógv)攻略：自驾穿行三条旅游公路，走近海蚀峡谷偶遇海鹦，徒步海岸悬崖欣赏全景和海蚀柱，附交通、停车和观鸟指南。
+---
+= 法罗群岛的杰格夫 (Gjógv): 峡谷、海鹦和徒步
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/
+
+杰格夫 (Gjógv) 是法罗群岛东岛 (Eysturoy) 最北端的一个偏远村落。凭借独特的海蚀峡谷景观、零门槛的海鹦观鸟机会，还有几条热门的徒步路线，这个宁静的传统北欧渔村成为热门的游客打卡地。
+
+toc::[]
+
+[#sea-gorge]
+== 海蚀峡谷
+
+在 Gjógv 村的东北角有一条长约 200 米的天然海蚀峡谷。两侧高耸的玄武岩峭壁保护着深邃的海水裂谷，使这里成为法罗群岛最著名的天然避风港之一。在通往峡谷底部的坡道上有一条绞盘牵引铁轨，用于将回港的船只拉上来停放在村里的平地上。
+
+.法罗群岛杰格夫 (Gjógv) 的海蚀峡谷。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-2400.avif 2400w"]
+
+法罗语 Gjógv 很直白，字面意思就是“峡谷”。不过它的发音比较特殊，读作 [t͡ʃɛkv]，词首的 _Gj-_ 听起来接近汉语拼音中的 _j_。 所以规范的中文音译是“杰格夫”。另一个常见的中文译名“格约格夫”实际上是参照英语发音规则而来的，并不准确。我们直接叫它“峡谷村”，好记，也好交流。
+
+[#puffins]
+== 海鹦观鸟点
+
+这条峡谷最吸引人的地方是海鹦 (Puffin)。在夏季，峡谷大山一侧的峭壁是海鹦筑巢栖息的地方。在清晨和傍晚，运气好的话会碰上归巢的海鹦。
+
+虽然峡谷这里比不上“海鹦之都”米基内斯岛 (Mykines) 那样数以十万计的鸟群规模，但是好在顺路，完全免费，还不用预约，全靠运气，也算是法罗群岛观赏海鹦的最佳地点之一了。
+
+在峡谷观赏海鹦的点有两处。在大山一侧的草坡上有一条悬崖步道，可以俯瞰 Gjógv 村。在峡谷出海口附近的步道上，可以隔着围栏看到悬崖上的土坡，那里经常可以近距离地看到海鹦。很可惜，我们徒步而上时，一场大雨不期而至，我们只好拼命跑回车里打道回府了。
+
+.在峡谷北侧悬崖步道俯瞰 Gjógv 村。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-church-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-church-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-church-4x3-2400.avif 2400w"]
+
+在低一点的峡谷南岸，也有一条铺装的步道，通往峡谷入海口的岬角。步道的尽头摆放着一张简陋的木质长椅。在 2005 年，当时还是丹麦王储的腓特烈与王妃玛丽曾经到过这里。村民们设立了这条玛丽的长椅 (Mary's Bænk) 作为纪念。在长椅的下方的悬崖边，有一小片空地，这里非常适合用长焦镜头蹲守峡谷对岸峭壁上的海鹦。
+
+[#hiking-barmur-ambadalur]
+== 徒步 Barmur 山肩
+
+在峡谷北岸的悬崖步道的尽头，有一个栅栏门，这里是海岸悬崖徒步路线的起点。越过栅栏门就将进入私人牧场范围，牧场主向每个人收取 50 丹麦克朗的维护费（包括木质阶梯等等）。虽然也可以银行转账，不过还是现场投币方便多了，**记得带现金**。值得一提的是，投币箱完全靠自觉。
+
+.法罗群岛 Gjógv 村的 Barmur 徒步起点指示牌。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-nidan-a-barm-trailhead-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-nidan-a-barm-trailhead-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-nidan-a-barm-trailhead-4x3-2400.avif 2400w"]
+
+从起点开始，最初的一段是木质的台阶。这段尽头之后不远继续沿着海岸悬崖转向西北方向，一直到山肩上的一处草坡，这里是山肩徒步 (niðan á Barm) 的“官方”终点，也就是起点指示牌上标记为 Barmur 的观景点。
+
+[TIP]
+.法罗语冷知识
+法罗语 niðan á Barm 的字面意思是“上到山肩”，而 Barmur 就是“山肩”。
+
+大多数人到山肩上的观景点就折返了，单程不到 1 公里。如果你意犹未尽可以继续沿着悬崖向前走，一直到山脊之上，或者爬到山峰之上，单程会多出 1 公里左右。这座山的法罗语名字 Fjallið 和 Gjógv 一样草率，字面意思就是“那座山”。村民们都懒得给它起个像样的名字。
+
+体力充沛的人可以继续翻过山脊，下到无人的 Ambadalur 山谷，再到西边的悬崖，这里可以近距离欣赏 Búgvin 海蚀柱。这座海蚀柱海拔 188 米，是法罗群岛最高的独立海蚀柱（仅次于沃格岛的link:{% post_url 2025-06-29-hiking-trollkonufingur %}[女巫手指]，不过后者的底部与主岛岩壁连成一体）。天气好的时候，还可以看到远处的巨人与女巫海蚀柱。
+
+从 Fjallið 山脊到 Búgvin 海蚀柱的悬崖观景点单程会再多出 1 公里左右。
+
+[#hike-hvithamar]
+== 徒步 Hvíthamar 小环线
+
+在 Gjógv 村和临村 Funningur 之间的 Hvíthamar 是一个热门的观景点。而以 Hvíthamar 观景点为核心的 Gjáarskarð - Hvíthamar - Skeggjanøv 小环线是一条经典的短途徒步路线，以俯瞰脚下的 Funningur 村和 Funningsfjørður 峡湾全景而闻名。
+
+徒步路线的起点位于 Gjógv 村 与 Funningur 村之间的盘山公路最高点、被称为**峡谷垭口** (Gjáarskarð) 的路边小型停车场。跨过架在围栏上的木梯，就是步道的起点了。这里设置了一块步道起点指示牌。
+
+.法罗群岛 Gjógv 村和 Funningur 村之间的 Hvíthamar 小环线徒步起点指示牌。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-hvithamar-trailhead-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-hvithamar-trailhead-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-hvithamar-trailhead-4x3-2400.avif 2400w"]
+
+前往第一处观景台 Hvíthamar 只需要 10 分钟左右。从 Hvíthamar 左转沿山脊向上爬大约 10 到 15 分钟，会来到一个小山丘顶端的岩台，这里就是 Skeggjanøv 观景点。这里也是牧场围栏转角，一段向左下山，一段沿山脊继续向上。沿着左侧围栏直直地下切就可以回到公路，完成一个小环线。这条小环线全程距离大约 1.5 公里，累计爬升 100 米多一点，需要大约 1 小时时间，属于非常轻松的徒步路线。
+
+[TIP]
+.法罗语冷知识
+法罗语 Hvíthamar 的意思是“白色的岩壁“。其中前边的 _Hvít-_ 就是“白色”，后缀 _-hamar_ 既指“锤子”，地理上也指“岩架”和“岩壁”。而 Skeggjanøv 更生动，前缀 _Skeggja-_ 指的是“胡须”，后缀 _-nøv_ 是“鼻子”，地理上指“岩鼻”和“岩角”。
+
+.法罗群岛 Funningur 村上方的 Hvíthamar 岩壁和 Skeggjanøv 岩鼻。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-funningur-hvithamar-skeggjanov-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-funningur-hvithamar-skeggjanov-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-funningur-hvithamar-skeggjanov-4x3-2400.avif 2400w"]
+
+[#hike-funningur]
+== 徒步 Funningur 村
+
+连接 Gjógv 村和邻村 Funningur 之间的古道也是热门的徒步路线，不过推荐以 Funningur 村作为起点。参考我们的法罗群岛最美村落系列攻略中的 Funningur 篇。
+
+[#getting-to-gjogv]
+== 如何前往 Gjógv 村
+
+前往 Gjógv 村**推荐自驾**。从首都托尔斯港开车一路向北，经连接主岛和东岛的跨海大桥 (Brúgvin um Streymin) 后，继续向北经西线的 link:{% post_url 2025-07-01-faroe-islands-eidi %}[Eiði] 村或者东线的 Funningur 村都可以到 Gjógv 村。这条路线需要大约 70 分钟，全程免费。
+
+此外，也可以穿过东岛海底隧道 (Eysturoyartunnilin) 之后北上。这个路线用时略少，但是需要缴纳不菲的海底隧道通行费，没有必要。
+
+{% assign links = site.data.affiliate.links %}
+
+在 Gjógv 村比较困扰我们的是如何停车。
+
+* 沿峡谷之路下来刚到村口，右手边就有一个整洁而且足以容纳几十辆车的停车场，很多攻略推荐这里，但现场挂着私人停车场 (Privat Parkering) 的牌子。
+* 在村里 Gjógv 峡谷 (Gjógv Natural Harbour) 那里有一小片空地可以停下几辆车，据说是公共停车场，但现场没有任何标识。
+* 此外，村里有家旅馆 ({{ links.denmark-faroe-gjaargardur-guesthouse.macro }}) 和一处房车与帐篷露营地 (https://www.campingbygjogv.com/[Flatnagarður])，都设有停车场，不过明确**仅限客人**。
+
+缺少官方信息，网上信息相互矛盾。我们的建议是先开进村子去峡谷旁的小停车场碰碰运气。如果那里停满了，就回到村口的停车场。
+
+如果不能自驾，乘坐公交车前往 Gjógv 村也是可行的。从托尔斯港出发乘坐开往克拉克斯维克方向的 400 路公交车 (https://www.ssl.fo/en/timetable/bus/400-klaksvik-torshavn[400 Tórshavn - Klaksvík])，到奥伊拉巴基 (Oyrarbakki) 的斯特雷明学校站 (Skúlin við Streymin) 站下车。这里是公交车枢纽站，前往主岛和东岛北部的几个小村子的公交车都是在这里换乘，包括前往 Gjógv 村的 201 路小巴 (https://www.ssl.fo/en/timetable/bus/201-oyrarbakki-gjogv[201 Oyrarbakki - Gjógv])。
+
+坐公交车最大的问题是行程规划不易。前往 Gjógv 村的 201 路的班次很少，周日干脆没有。在夏季的旺季之外，还需要电话预约。而且，法罗群岛的公交车不便宜，托尔斯港到 Gjógv 村换乘加往返一共要买四张车票，一个人就要总共 160 丹麦克朗。
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="faroe-islands-gjogv-pois" %}
+++++

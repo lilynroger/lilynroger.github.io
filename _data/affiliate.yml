@@ -71,3 +71,6 @@ links:
   denmark-faroe-the-view:
     macro: link:https://www.theview.fo/[The View]
     url: https://www.theview.fo/
+  denmark-faroe-gjaargardur-guesthouse:
+    macro: link:https://www.gjaargardur.fo/[Gjáargarður Guesthouse]
+    url: https://www.gjaargardur.fo/
