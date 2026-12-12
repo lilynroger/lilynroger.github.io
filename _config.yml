@@ -58,6 +58,8 @@ exclude:
   - vendor/gems/
   - vendor/ruby/
 
+# The domain name for assets
+assets_url: https://assets.lilyroger.com
 # The base path for images (with trailing '/')
 image_path: https://assets.lilyroger.com/images/
 
