@@ -1,0 +1,12 @@
+{%- assign lang = include.lang -%}
+{%- assign item = site.data.pronunciations[lang][include.id] -%}
+{%- assign ipa_text = include.ipa | default: item.ipa -%}
+{%- if item and ipa_text -%}
+  {%- assign default_file = include.id | append: ".mp3" -%}
+  {%- assign file_name = item.file | default: default_file -%}
+  {%- assign base_url = site.assets_url | remove_last: "/" -%}
+  {%- assign audio_src = base_url | append: "/audio/pronunciations/" | append: lang | append: "/" | append: file_name -%}
+  <span class="lr-ipa-pronounce" data-audio="{{ audio_src }}" onclick="playPronunciation(this)" title="点击播放 {{ item.native }} 的发音" role="button" tabindex="0"><span class="lr-ipa-symbol">{{ ipa_text }}</span> <span class="sound-wave" aria-hidden="true"><i></i><i></i><i></i></span></span>
+{%- elsif ipa_text -%}
+  <span class="lr-ipa-symbol">{{ ipa_text }}</span>
+{%- endif -%}

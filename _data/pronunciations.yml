@@ -1,0 +1,9 @@
+fao:
+  funningur:
+    native: "Funningur"
+    ipa: "/ˈfʊnːɪŋkʊɹ/"
+    file: "funningur.mp3"
+  gjogv:
+    native: "Gjógv"
+    ipa: "/t͡ʃɛkv/"
+    file: "gjokv.mp3"

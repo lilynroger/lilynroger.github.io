@@ -8,15 +8,16 @@ image:
     - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-4x3-2400.avif 2400w
 
 layout: article
-map: true
 categories: posts
 date: 2025-07-01 16:45:00 +0100
-last_modified_at: 2026-12-11 13:00:00 +0800
+last_modified_at: 2026-12-12 20:30:00 +0800
 tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
 tagline: 法罗群岛最美村落系列
-description: 法罗群岛杰格夫(Gjógv)攻略：自驾穿行三条旅游公路，走近海蚀峡谷偶遇海鹦，徒步海岸悬崖欣赏全景和海蚀柱，附交通、停车和观鸟指南。
+description: 法罗群岛峡谷村杰格夫(Gjógv)攻略：自驾穿行三条旅游公路，走近海蚀峡谷偶遇海鹦，徒步海岸悬崖欣赏全景和海蚀柱，附交通、停车和观鸟指南。
+map: true
+pronounce: true
 ---
-= 法罗群岛的杰格夫 (Gjógv): 峡谷、海鹦和徒步
+= 法罗群岛的峡谷村杰格夫 Gjógv: 峡谷、海鹦和徒步
 :page-liquid: true
 :toc: macro
 :toclevels: 2
@@ -35,7 +36,7 @@ toc::[]
 .法罗群岛杰格夫 (Gjógv) 的海蚀峡谷。
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-2400.avif 2400w"]
 
-法罗语 Gjógv 很直白，字面意思就是“峡谷”。不过它的发音比较特殊，读作 [t͡ʃɛkv]，词首的 _Gj-_ 听起来接近汉语拼音中的 _j_。 所以规范的中文音译是“杰格夫”。另一个常见的中文译名“格约格夫”实际上是参照英语发音规则而来的，并不准确。我们直接叫它“峡谷村”，好记，也好交流。
+法罗语 Gjógv 很直白，字面意思就是“峡谷”。不过它的发音比较特殊，读作 pass:[{% include pronounce.html lang="fao" id="gjogv" %}] ，词首的 _Gj-_ 听起来接近汉语拼音中的 _j_。 所以规范的中文音译是“杰格夫”。另一个常见的中文译名“格约格夫”实际上是参照英语发音规则而来的，并不准确。我们直接叫它“峡谷村”，好记，也好交流。
 
 [#puffins]
 == 海鹦观鸟点
