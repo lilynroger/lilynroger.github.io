@@ -1,4 +1,3 @@
-// assets/js/pronounce.js
 let currentPronounceAudio = null;
 let currentPronounceEl = null;
 
@@ -28,7 +27,7 @@ function playPronunciation(el) {
 }
 
 document.addEventListener('keydown', (e) => {
-  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('lr-ipa-pronounce')) {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('lr-phonetic')) {
     e.preventDefault();
     playPronunciation(e.target);
   }
