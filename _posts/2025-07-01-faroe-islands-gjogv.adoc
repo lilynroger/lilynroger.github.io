@@ -36,7 +36,7 @@ toc::[]
 .法罗群岛杰格夫 (Gjógv) 的海蚀峡谷。
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gjogv/faroe-islands-gjogv-gorge-4x3-2400.avif 2400w"]
 
-法罗语 Gjógv 很直白，字面意思就是“峡谷”。不过它的发音比较特殊，读作 pass:[{% include pronounce.html lang="fao" id="gjogv" %}]，词首的 _Gj-_ 听起来接近汉语拼音中的 _j_。 所以规范的中文音译是“杰格夫”。另一个常见的中文译名“格约格夫”实际上是参照英语发音规则而来的，并不准确。我们直接叫它“峡谷村”，好记，也好交流。
+法罗语 Gjógv 很直白，字面意思就是“峡谷”。不过它的发音比较特殊，读作 pronounce:gjogv[lang="fao"]，词首的 _Gj-_ 听起来接近汉语拼音中的 _j_。 所以规范的中文音译是“杰格夫”。另一个常见的中文译名“格约格夫”实际上是参照英语发音规则而来的，并不准确。我们直接叫它“峡谷村”，好记，也好交流。
 
 [#puffins]
 == 海鹦观鸟点
