@@ -1,0 +1,110 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-4x3-1200.avif
+  alt: 法罗群岛的发现之地：富宁厄 Funningur。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-4x3-2400.avif 2400w
+
+layout: article
+categories: posts
+date: 2025-07-01 17:30:00 +0100
+last_modified_at: 2026-12-14 21:00:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 法罗群岛最美村落系列
+description: 法罗群岛的“发现之地”富宁厄(Funningur)攻略：旅游公路，徒步Hvíthamar和Gjógv村，附如何发音与如何前往指南。
+map: true
+phonetic: true
+---
+= 法罗群岛的发现之地：富宁厄 Funningur
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/
+
+富宁厄 (Funningur) 是法罗群岛东岛 (Eysturoy) 西北海岸一个偏远村落，坐落在三面群山环抱的深谷中，扼守富宁厄峡湾 (Funningsfjørður) 入口一侧。这里是维京人最早抵达法罗群岛的落脚点。在村庄西南方的盘山公路上，村庄的木屋、蜿蜒的海岸线和山峦交织的画面，是最经典的法罗群岛明信片画面。
+
+[TIP]
+法罗语 _Funningur_ 的发音是 phonetic:funningur[lang="fao"]，接近“富宁古尔”，不过更常见的译名是“富宁厄”。其它也会碰到译成“芬宁古尔”的，参照的是英语发音规则，并不规范。
+
+toc::[]
+
+[#finding]
+== 发现之地
+
+法罗语 _Funningur_ 的意思是“发现”，与英语中的 _Finding_ 同源。在公元 9 世纪，挪威的维京人 Grímur Kamban 是最早发现这里、并在此登陆的北欧人，开启了维京人在法罗群岛定居的历史，村子因此得名。
+
+在村庄教堂的墓地旁，有一座 Grímur Kamban 的青铜雕像，由法罗群岛著名雕塑家 Hans Pauli Olsen 创作，于 2023 年 10 月 揭幕。这位雕塑家也是卡尔斯岛 (Kalsoy) 著名地标“海豹女” (Kópakonan) 雕塑的创作者。
+
+不过值得一提的是，维京人并不是最早“发现”法罗群岛的人。远在维京人之前，其实就有爱尔兰修士跨海来到法罗群岛牧羊清修，只是随着维京船队的到来，修士们可能不愿与异教徒为伍，也不堪其扰，就离开了法罗群岛。
+
+[#funnings-kirkja]
+== 富宁厄教堂
+
+**富宁厄教堂** (Funnings kirkja) 建于 1847 年，是法罗群岛现存的十座传统木结构草皮屋顶教堂之一，紧邻海边与河口，是村里最具标志性的拍摄打卡地。教堂内部原汁原味的木雕和古老陈设也值得一看。
+
+[#tourist-routes]
+== 旅游公路
+
+在富宁厄盘山公路上的三岔路口，是连接东岛西北部三个村庄的公路交会点，这三条公路都是被称为“毛茛花之路”（或直译为“小太阳花之路”）的法罗群岛官方旅游公路。一个路口，三块黄色毛茛花标志的路牌，是群岛旅游公路最集中的地方：
+
+* 通往西边的埃伊 (Eiði): 埃伊垭口之路 (Um Eiðisskarð)
+* 通往北边的杰格夫 (Gjógv): 峡谷之路 (Gjáarleið)
+* 通往东边的富宁厄 (Funningur): 富宁厄之路 (Funningsleið)
+
+可惜我们忘记了拍照。如果你恰好路过此地，并拍摄了三块路牌的高清照片。欢迎联系我们，分享你的照片。
+
+[#hike-hvithamar]
+== 徒步 Hvíthamar 小环线
+
+在富宁厄北侧山肩上的 Hvíthamar 是一个热门的观景点。而以这个观景点为核心的 Gjáarskarð - Hvíthamar - Skeggjanøv 小环线是一条经典的短途徒步，以俯瞰脚下的富宁厄村和峡湾全景而闻名。
+
+徒步路线的起点位于 Funningur 和 Gjógv 两村之间的盘山公路最高点、被称为**峡谷垭口** (Gjáarskarð) 的路边小型停车场。跨过架在围栏上的木梯，就是步道的起点了，这里有一块步道起点指示牌。
+
+.在 Funningur 和 Gjógv 两村之间的 Hvíthamar 小环线徒步起点指示牌。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-hvithamar-trailhead-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-hvithamar-trailhead-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-hvithamar-trailhead-4x3-2400.avif 2400w"]
+
+前往第一处观景台 Hvíthamar 只需要 10 分钟左右。从 Hvíthamar 左转沿山脊向上爬大约 10 到 15 分钟，会来到一个小山丘顶端的岩台，这里就是 Skeggjanøv 观景点。这里也是牧场围栏的转角，一段向左下山，一段沿山脊继续向上。沿着左侧围栏直直地下切就可以回到公路，完成一个小环线。这条小环线全程距离大约 1.5 公里，累计爬升 100 米多一点，需要大约 1 小时时间，属于非常轻松的徒步路线。
+
+[TIP]
+法罗语 Hvíthamar 的意思是“白色的岩壁“。其中前边的 _Hvít-_ 就是“白色”，后缀 _-hamar_ 既指“锤子”，地理上也指“岩架”和“岩壁”。而 Skeggjanøv 更生动，前缀 _Skeggja-_ 指的是“胡须”，后缀 _-nøv_ 是“鼻子”，地理上指“岩鼻”和“岩角”。
+
+.在富宁厄上方的 Hvíthamar 岩壁（画面左上角）和 Skeggjanøv 岩鼻（露出一点）。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-hvithamar-skeggjanov-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-hvithamar-skeggjanov-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-hvithamar-skeggjanov-4x3-2400.avif 2400w"]
+
+[#hike-gjogv]
+== 徒步 Gjógv 村
+
+连接 Funningur 村和邻村 Gjógv 之间的古道也是热门的经典徒步穿越路线，单程约 4 公里，累计爬升约 300 米左右，需要 1 小时 30 分钟左右。
+
+因为靠近 Funningur 一端的坡度更陡峭一些，考虑对膝盖友好一点的话，可以把 Funningur 村作为起点。
+
+.在 Funningur 村盘山公路旁偶遇一群法罗鹅。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-goose-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-goose-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-goose-4x3-2400.avif 2400w"]
+
+[#getting-to-gjogv]
+== 如何前往 Funningur 村
+
+前往 Funningur 村**最推荐的方式是自驾**。从首都托尔斯港开车一路向北，经连接主岛和东岛的跨海大桥 (Brúgvin um Streymin) 后，继续向北经西线的 link:{% post_url 2025-07-01-faroe-islands-eidi %}[Eiði] 村，翻越垭口 (Eiðisskarð) 走盘山公路下山到 Funningur 村。这条路线全程免费，沿途风景极佳，盘山公路上可以俯瞰 Funningur 村。
+
+此外，也可以穿过东岛海底隧道 (Eysturoyartunnilin) 之后北上，沿着东线的峡湾可以直达 Funningur 村。这个路线最快，只需要 45 分钟左右，但是需要缴纳不菲的**海底隧道通行费**，没有必要。
+
+.在盘山公路上俯瞰 Funningur 村。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-overlook-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-overlook-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-funningur/faroe-islands-funningur-overlook-4x3-2400.avif 2400w"]
+
+乘坐公交车前往 Funningur 村也是有可能的。从托尔斯港出发，乘坐开往克拉克斯维克 (Klaksvík) 方向的 400 路公交车 (https://www.ssl.fo/en/timetable/bus/400-klaksvik-torshavn[400 Tórshavn - Klaksvík])，到奥伊拉巴基 (Oyrarbakki) 的斯特雷明学校站 (Skúlin við Streymin) 站下车。这里是公交车枢纽站，前往主岛和东岛北部的几个小村子的公交车都是在这里换乘，包括前往 Gjógv 村的 201 路小巴 (https://www.ssl.fo/en/timetable/bus/201-oyrarbakki-gjogv[201 Oyrarbakki - Gjógv])，而这趟小巴**可以**经停 Funningur 站。
+
+问题是 201 路本质上是校车和通勤车，班次很少，必须**提前电话预约**才会绕道去 Funningur 村。更要命的是，周六日和夏季学校放暑假的时候，前往 Gjógv 的小巴干脆不停 Funningur 村了。
+
+在 Funningur 村口的小桥旁边和海边教堂附近设有小型公共停车场和公共卫生间；但村里没有超市、餐厅或加油站，最近的补给点在约 20 分钟车程外的 Norðskáli 或 Oyrarbakki 区域。
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="faroe-islands-funningur-pois" %}
+++++

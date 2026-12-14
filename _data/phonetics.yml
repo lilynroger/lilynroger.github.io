@@ -1,9 +1,33 @@
 fao:
+  eidi:
+    native: "Eiði"
+    ipa: "/ˈaiːjɪ/"
+    file: "eidi.mp3"
   funningur:
     native: "Funningur"
     ipa: "/ˈfʊnːɪŋkʊɹ/"
     file: "funningur.mp3"
+  gasadalur:
+    native: "Gásadalur"
+    ipa: "/ˈgɔasadɛalʊɹ/"
+    file: "gasadalur.mp3"
   gjogv:
     native: "Gjógv"
     ipa: "/t͡ʃɛkv/"
     file: "gjokv.mp3"
+  mulafossur:
+    native: "Múlafossur"
+    ipa: "/ˈmʏla.fɔsːʊɹ/"
+    file: "mulafossur.mp3"
+  tjornuvik:
+    native: "Tjørnuvík"
+    ipa: "[t͡ʃʰœtnʊ.vʊiːk]"
+    file: "tjornuvik.mp3"
+  saksun:
+    native: "Saksun"
+    ipa: "/ˈsaksʊn/"
+    file: "saksun.mp3"
+  vagar:
+    native: "Vágar"
+    ipa: "/ˈvɔːar/"
+    file: "vagar.mp3"

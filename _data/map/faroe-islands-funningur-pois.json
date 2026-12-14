@@ -1,0 +1,145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Funnings kirkja ",
+        "osm_tags": "amenity=place_of_worship",
+        "description": "建于 1847 年的传统焦油木结构小教堂，拥有标志性的草皮屋顶，紧邻海边与河口，是当地最具代表性的拍摄地标。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.96641,
+          62.28682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Grímur Kamban",
+        "osm_id": "node/14488378101",
+        "osm_tags": "tourism=artwork, artwork_type=statue, artist_name=Hans Pauli Olsen",
+        "description": "最早在法罗群岛定居的维京人雕像，由法罗群岛著名雕塑家 Hans Pauli Olsen 创作，于 2023 年 10 月 揭幕，材质为青铜，放置在岩石景观设置中，位于 Funningur 教堂的墓地旁。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9662523,
+          62.2865317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "毛茛花路牌",
+        "description": "法罗群岛三条官方旅游公路的交汇处，立有三块毛茛花标记的路牌：埃伊垭口之路 (Um Eiðisskarð)、峡谷之路 (Gjáarleið)、富宁之路 (Funningsleið)。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9883392,
+          62.2895515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gjáarskarð - Hvíthamar - Skeggjanøv",
+        "osm_id": "node/9896933032",
+        "osm_tags": "amenity=parking",
+        "description": "峡谷垭口 (Gjáarskarð) 的路边小型停车场，是前往 Hvithamar 和 Skeggjanøv 两个观景点的徒步路线起点。三角形的小环线全程距离大约 1.5 公里，累计爬升约 115 米，用时 1 小时左右。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9703227,
+          62.2982259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hvíthamar",
+        "osm_id": "node/9926680527",
+        "osm_tags": "tourism=viewpoint",
+        "description": "观景点，这里可以俯瞰蜿蜒的 Funningsfjørður 峡湾，以及山脚下的 Funningur 村。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9637521,
+          62.2940247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Skeggjanøv",
+        "osm_id": "node/5651100117",
+        "osm_tags": "tourism=viewpoint",
+        "description": "山脊观景点，天气晴朗时，这里可以远眺法罗群岛最高峰 Slættaratindur 以及相邻的 Kalsoy 岛。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9615115,
+          62.2975936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9985408,
+          62.2070435
+        ]
+      },
+      "properties": {
+        "name": "Skúlin við Streymin",
+        "name_zh": "斯特雷明学校站",
+        "description": "斯特雷明学校站 (Skúlin við Streymin) 位于斯特雷明大桥跨海大桥 (Brúgvin um Streymin) 东侧桥头学校旁。作为奥伊拉巴基 (Oyrarbakki) 的公交枢纽，是托尔斯港始发的 400 路与前往主岛北端几个村落的小巴的核心换乘站。"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eiði",
+        "osm_id": "node/392519729",
+        "osm_tags": "place=village, name=Eiði",
+        "description": "位于东岛（Eysturoy）西北端的海岸村落，拥有面向北大西洋的海湾与足球场，也是通往山脊观景台远眺巨人与女巫海蚀柱（Risin og Kellingin）的门户。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.09196,
+          62.29931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gjógv",
+        "osm_id": "node/29023741",
+        "osm_tags": "place=village",
+        "description": "杰格夫，法罗群岛东岛上的村庄，得名于村内的海蚀峡谷。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.9430295,
+          62.3257427
+        ]
+      }
+    }
+  ]
+}
