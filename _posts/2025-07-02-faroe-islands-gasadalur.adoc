@@ -34,7 +34,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 
 {% assign links = site.data.affiliate.links %}
 
-戈萨达鲁尔村无疑是法罗群岛最值得体验的村庄之一。我们在法罗群岛的前半段行程就选择住在村里的 {{ links.denmark-faroe-gasadalur-apartments.url }}[Gásadalur Apartments] 度假公寓。深藏在世界边缘的山谷中，紧邻壮丽的穆拉瀑布，终身难忘的体验。
+戈萨达鲁尔村无疑是法罗群岛最值得体验的村庄之一。我们在法罗群岛的前半段行程就选择住在村里的 aff:fo-gasadalur-apartments[] 度假公寓。深藏在世界边缘的山谷中，紧邻壮丽的穆拉瀑布，终身难忘的体验。
 
 .戈萨达鲁尔村的 Gásadalur Apartments 度假公寓（紧邻公交车站）。
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-apartments-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-apartments-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-apartments-4x3-2400.avif 2400w"]

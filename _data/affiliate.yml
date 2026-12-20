@@ -1,4 +1,7 @@
 links:
+  fo-gasadalur-apartments:
+    title: Gásadalur Apartments
+    url: https://www.dpbolvw.net/click-101924348-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffo%2Fgasadalur-apartments-world-famous-waterfall.en-gb.html
   a:
     a-rorbuer:
       link: https://hotels.ctrip.com/hotels/detail/?cityId=98642&hotelId=12767236&AllianceID=7230392&sid=267087507&ouid=kfptpcljzh
@@ -63,6 +66,7 @@ links:
     nyvagar-rorbuhotell:
       macro: link:https://hotels.ctrip.com/hotels/detail/?cityId=297399&hotelId=9877246&AllianceID=7230392&sid=267087507&ouid=kfptpcljzh[Nyvågar Rorbuhotell - by Classic Norway Hotels]
   denmark-faroe-gasadalur-apartments:
+    title: Gásadalur Apartments
     macro: https://www.dpbolvw.net/click-101924348-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffo%2Fgasadalur-apartments-world-famous-waterfall.en-gb.html[Gásadalur Apartments]
     url: https://www.dpbolvw.net/click-101924348-17293139?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Ffo%2Fgasadalur-apartments-world-famous-waterfall.en-gb.html
   denmark-faroe-mulafossur-cottages:
