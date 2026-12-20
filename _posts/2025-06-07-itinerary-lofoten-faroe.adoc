@@ -94,6 +94,8 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/itinerary-lo
 
 罗弗敦群岛是我们此行的主要目的地，然后是法罗群岛。我们分别在罗弗敦群岛和法罗群岛住了 9 晚和 6 晚。此外，乘机到达和离开北欧时分别在哥本哈根和奥斯陆停留了 1 晚和 2 晚。下面是此行的住宿一览表：
 
+{% assign links = site.data.affiliate.links %}
+
 .住宿一览表
 [cols="4,6,2"]
 |===
@@ -104,7 +106,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/itinerary-lo
 | 1 晚
 
 | 法罗群岛，Gásadalur
-| Gásadalur Apartments @ World famous waterfall
+| {{ links.denmark-faroe-gasadalur-apartments.url }}[Gásadalur Apartments]
 | 3 晚
 
 | 法罗群岛，Tórshavn
