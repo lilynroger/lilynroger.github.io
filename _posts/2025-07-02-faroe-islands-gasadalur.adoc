@@ -25,14 +25,14 @@ description: 位于法罗群岛沃格岛 (Vágar) 上的戈萨达鲁尔村 (Gás
 
 在法罗群岛沃格岛 (Vágar) 西部的山谷中，隐藏着戈萨达鲁尔村。这里是法罗群岛最具标志性的穆拉瀑布 (Múlafossur) 的所在地。三面被沃格岛最高的山峦环绕，西面隔海相望的是海鹦之岛米基内斯岛 (Mykines)。在 2004 年山岭隧道打通前，这里曾是法罗群岛最后一个没有通公路的村庄，近乎与世隔绝。
 
+aff_disclosure::[]
+
 从词源上看，戈萨达鲁尔的法罗语名字 Gásadalur 由两部分组成，其中 _Gása-_ 的意思是“鹅”；而 _-dalur_ 在法罗群岛的地名中很常见，意思是“山谷”；合起来的字面意思就是“鹅谷”。据说是因为这个地方自古以来就有野鹅在夏季栖息在山谷中。
 
 戈萨达鲁尔只有十几个居民。除了养羊种地之外，他们还经营着餐馆、民宿和礼品店。
 
 .戈萨达鲁尔村的羊（法罗群岛名字的含义就是“绵羊之岛”）。
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-sheep-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-sheep-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-sheep-4x3-2400.avif 2400w"]
-
-{% assign links = site.data.affiliate.links %}
 
 戈萨达鲁尔村无疑是法罗群岛最值得体验的村庄之一。我们在法罗群岛的前半段行程就选择住在村里的 aff:fo-gasadalur-apartments[] 度假公寓。深藏在世界边缘的山谷中，紧邻壮丽的穆拉瀑布，终身难忘的体验。
 
@@ -66,11 +66,11 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 .戈萨达鲁尔村的维京鸡。
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-viking-chicken-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-viking-chicken-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-gasadalur-viking-chicken-4x3-2400.avif 2400w"]
 
-在上面的照片背景中，可以看到几间深入山谷的小木屋，它们是穆拉瀑布度假小屋 ({{ links.denmark-faroe-mulafossur-cottages.url }}[Múlafossur Cottages])。下次如果有机会，一定要试试住两天看看。
+在上面的照片背景中，可以看到几间深入山谷的小木屋，它们是穆拉瀑布度假小屋 (aff:fo-mulafossur-cottages[])。下次如果有机会，一定要试试住两天看看。
 
 需要注意的是，萨达鲁尔村连个杂货店都没有。如果选择住在村里，记得在来的路上，在靠近机场的瑟沃格超市 (Á Sørvágur) 采购食材。
 
-如果既想住得离超市、机场和码头近一点，又想坐拥美景，也可以考虑住在临近的伯尔村 (Bøur)。特别伯尔边上是一家名字叫 {{ links.denmark-faroe-the-view.url }}[The View] 的度假小屋，就在机场通往戈萨达鲁尔村的“鹅谷之路”旁，独占海上拱门大海蚀柱和尖峰岛的无敌视角。海边斜坡上的几间草顶木屋本身就是法罗群岛最具标志性的景观之一。
+如果既想住得离超市、机场和码头近一点，又想坐拥美景，也可以考虑住在临近的伯尔村 (Bøur)。特别伯尔边上是一家名字叫 aff:fo-the-view[] 的度假小屋，就在机场通往戈萨达鲁尔村的“鹅谷之路”旁，独占海上拱门大海蚀柱和尖峰岛的无敌视角。海边斜坡上的几间草顶木屋本身就是法罗群岛最具标志性的景观之一。
 
 .伯尔村 (Bøur) 的 The View 度假小屋。
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-bour-the-view-cottages-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-bour-the-view-cottages-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-gasadalur/faroe-islands-bour-the-view-cottages-4x3-2400.avif 2400w"]
