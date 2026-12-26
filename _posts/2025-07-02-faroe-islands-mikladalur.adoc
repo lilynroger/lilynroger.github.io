@@ -1,0 +1,99 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-4x3-1200.avif
+  alt: 法罗群岛卡尔斯岛 (Kalsoy) 上的 Mikladalur 村。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-4x3-2400.avif 2400w
+
+layout: article
+categories: posts
+date: 2025-07-02 14:45:00 +0100
+last_modified_at: 2026-12-26 14:00:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 法罗群岛最美村落系列
+description: 法罗群岛卡尔斯岛（Kalsoy）上的 Mikladalur 村攻略：海豹女雕像、草皮屋顶小屋和红顶教堂，附地名如何发音与如何前往交通指南。
+map: true
+phonetic: true
+---
+= 法罗群岛的“大谷”村 Mikladalur：海豹女、草顶小屋和红顶教堂
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/
+:url-funningur: {% post_url 2025-07-01-faroe-islands-funningur %}
+:url-kalsoy: {% post_url 2025-07-02-day-trip-to-kalsoy %}
+
+卡尔斯岛 (Kalsoy) 因为卡卢尔灯塔 (Kallur Lighthouse) 徒步和詹姆斯·邦德的墓碑而成为法罗群岛最热门的目的地之一。岛上的 Mikladalur 村以海边的海豹女雕像 (Kópakonan)、传统草皮屋顶民居、红顶小教堂闻名，是卡尔斯岛一日游不可错过的重要一站。
+
+toc::[]
+
+[#great-valley]
+== 大山谷
+
+法罗群岛的先民们起名字很直接，Mikladalur 的字面意思是“大山谷”，其中 _Mikla-_ 的意思是“大”；而词尾 _-dalur_ 很常见，意思是“山谷”（法罗群岛最著名的鹅谷 Gásadalur 村也是这个词尾）。村子坐落在由冰川刨蚀出来的宽阔冰斗之中，三面环山，一面向海，是岛上最大的村子。
+
+**如何发音：**法罗语 Mikladalur 的发音是 phonetic:mikladalur[lang="fao"]，接近“米克拉达鲁尔”。
+
+[#turf-roofed]
+== 草皮屋顶小屋
+
+Mikladalur 村拥有几栋法罗群岛最经典的传统草皮屋顶木屋。一定要留意其中的一栋木屋，旁边有一间可爱的小草顶窝棚，是最具童话色彩的草顶木屋打卡点。
+
+.卡尔斯岛 (Kalsoy) 上的 Mikladalur 村拥有最经典的法罗群岛传统草皮屋顶木屋。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-turf-roofed-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-turf-roofed-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-turf-roofed-4x3-2400.avif 2400w"]
+
+[#mikladalur-church]
+== 白墙红顶教堂
+
+整个 Mikladalur 村最醒目的建筑就是它的教堂了。教堂遗址可以追溯至 16 世纪末或者 17 世纪初，如今的这座教堂是 1915 年在 19 世纪的教堂基础上改建而来的。白色石墙、红色屋顶、带尖顶的小钟楼、还有黄色木门，在背景中的卡尔斯峡湾 (Kalsoyarfjørður) 和对面的昆岛 (Kunoy) 的映衬下，强烈的视觉冲击力让人觉得不真实。
+
+.在卡尔斯峡湾 (Kalsoyarfjørður) 和对面昆岛 (Kunoy) 映衬下的 Mikladalur 教堂。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-church-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-church-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-church-4x3-2400.avif 2400w"]
+
+在教堂前的溪流边，还有一座红墙草顶的传统水磨坊，建于 19 世纪 70 年代，经过修缮后保留至今。
+
+.Mikladalur 村庄教堂前的传统水磨坊。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-water-mill-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-water-mill-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-water-mill-4x3-2400.avif 2400w"]
+
+[#seal-woman-statue]
+== 海豹女雕像
+
+在法罗群岛的古老传说中，海豹其实是被海洋夺去生命的人类化身。每年一次，他们能够脱下海豹皮，化身人形登上陆地。一位年轻的 Mikladalur 农夫在月夜的海岸边，目睹了一位海豹女脱下海豹皮，化身为人形在岸边翩翩起舞。他为海豹女的美丽所倾倒，于是偷走了她的海豹皮。失去了返回大海能力的海豹女，被迫留在了人间，成为了这位农夫的妻子。
+
+他们在一起生活了许多年，海豹女也成为了一位贤惠的妻子和母亲。然而，她始终深深地思念着海洋和原来的家，常常独自一人惆怅地凝望着大海。后来，她偶然发现了被丈夫藏起来的海豹皮。于是，她毫不犹豫地披上外皮，义无反顾地返回了大海，离开了她的人类家庭。
+
+当地的村民有捕猎海豹的习俗。海豹女托梦给农夫，请求他不要伤害她的海豹伴侣和孩子。然而，悲剧还是发生了，她的海豹伴侣和幼仔最终还是被农夫和村民杀害了。
+
+悲痛欲绝的海豹女因此化作女妖对农夫和村民发出了诅咒，诅咒他们未来将在海上遭遇不幸，以此作为报复。据说，她的诅咒至今仍在制造着海难和悬崖悲剧。
+
+海豹女和农夫的孩子最终得以长大成人，并有了他们的后代。时至今日，法罗群岛的很多人天生有并趾。脚趾之间的皮肤没有完全分离，有点像脚蹼。据说，这证明法罗人仍然带有海豹女的血脉。
+
+如今，在 Mikladalur 村，一座著名的海豹女雕像 (Seal Woman, 法罗语: Kópakonan) 就伫立在卡尔斯峡湾岸边的巨石之上。雕像由法罗群岛著名雕塑家 Hans Pauli Olsen 创作，于 2014 年落成。
+
+[TIP]
+雕塑家 Hans Pauli Olsen 也创作了位于东岛 (Eysturoy) 上的 Funningur 村教堂旁的 Grímur Kamban 青铜雕像。参考我们的攻略：link:{url-funningur}[法罗群岛的发现之地：富宁厄 Funningur]。
+
+.Mikladalur 村的海豹女雕像 (Seal Woman, 法罗语: Kópakonan)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-kopakonan-seal-woman-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-kopakonan-seal-woman-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-kopakonan-seal-woman-4x3-2400.avif 2400w"]
+
+沿着村里的步道往海边方向走，在山崖顶部的观景平台，可以俯瞰峡湾和海岸边的雕像。沿着通往海边的石阶，就可以走到海豹女雕像所在的平台。
+
+.Mikladalur 村走近海豹女雕像的石阶。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-cliffside-staircase-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-cliffside-staircase-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-mikladalur/faroe-islands-mikladalur-cliffside-staircase-4x3-2400.avif 2400w"]
+
+[#getting-to-mikladalur]
+== 如何前往 Mikladalur 村
+
+前往 Mikladalur 村，需要从法罗群岛的第二大城市克拉克斯维克（Klaksvík）乘轮渡登上卡尔斯岛，再换乘 506 路公交车。全程公共交通紧密接驳，不过班次极少，需要严格依据轮渡和公交车的时刻表规划行程。参考我们的攻略：link:{url-kalsoy}[卡尔斯岛一日游]。
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="fo-mikladalur" %}
+++++
