@@ -19,6 +19,10 @@ fao:
     native: "Múlafossur"
     ipa: "/ˈmʏla.fɔsːʊɹ/"
     file: "mulafossur.mp3"
+  mikladalur:
+    native: "Mikladalur"
+    ipa: "/ˈmɪklaˌdɛalʊr/"
+    file: "mikladalur.mp3"
   tjornuvik:
     native: "Tjørnuvík"
     ipa: "[t͡ʃʰœtnʊ.vʊiːk]"

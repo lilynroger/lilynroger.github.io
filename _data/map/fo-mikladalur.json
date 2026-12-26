@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tórshavn",
+        "description": "托尔斯港，法罗群岛首府和最大城市。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.76445, 62.00727]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Klaksvík",
+        "osm_id": "node/6640896182",
+        "osm_tags": "amenity=ferry_terminal, public_transport=station",
+        "description": "克拉克斯维克码头，位于法罗群岛第二大城镇克拉克斯维克，是搭乘 56 路渡轮前往卡尔斯岛（Kalsoy）的出发码头。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.58929, 62.23027]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kalsoy",
+        "name_local": "Syðradalur Ferry Terminal (Kalsoy)",
+        "osm_id": "node/1632539646",
+        "osm_tags": "amenity=ferry_terminal, public_transport=station",
+        "description": "卡尔斯岛码头，位于卡尔斯岛 (Kalsoy) 南端 Syðradalur 村，是登岛自驾或换乘 506 路公交的唯一门户。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.66449, 62.24632]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mikladalur",
+        "osm_id": "node/29023772",
+        "osm_tags": "place=village",
+        "description": "卡尔斯岛上最大的村庄，坐落在东岸壮丽的冰斗山谷中，以传统草皮屋顶民居、白墙红顶教堂及海岸边的“海豹女” (Kópakonan) 青铜雕像闻名。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.76608, 62.33519]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trøllanes",
+        "osm_id": "node/29023815",
+        "osm_tags": "place=village",
+        "description": "卡尔斯岛上最北端的袖珍村落，是前往卡卢尔灯塔（Kallur Lighthouse）悬崖徒步的起点。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-6.78747, 62.36129]
+      }
+    }
+  ]
+}
