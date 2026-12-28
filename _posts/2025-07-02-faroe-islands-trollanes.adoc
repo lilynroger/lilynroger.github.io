@@ -1,0 +1,97 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/james-bond-tombstone-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif
+  alt: 法罗群岛卡尔斯岛上的 Trøllanes 北部、卡鲁尔灯塔附近的 007 詹姆斯·邦德墓碑。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/james-bond-tombstone-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/james-bond-tombstone-kallur-lighthouse-kalsoy-faroe-islands-4x3-2400.avif 2400w
+
+layout: article
+categories: posts
+date: 2025-07-02 11:00:00 +0100
+last_modified_at: 2026-12-28 09:30:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 法罗群岛最美村落系列
+description: 法罗群岛 Trøllanes 攻略：卡尔斯岛巨魔角、卡鲁尔灯塔（Kallur Lighthouse）徒步、007 邦德墓碑、海鹦观鸟，附地名发音与前往交通指南。
+map: true
+phonetic: true
+---
+= 法罗群岛的巨魔角 Trøllanes：卡鲁尔灯塔徒步、007 邦德墓碑和海鹦观鸟
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/
+:url-kalsoy: {% post_url 2025-07-02-day-trip-to-kalsoy %}
+:url-vagar: {% post_url 2025-06-29-one-day-road-trip-on-vagar-island %}
+
+Trøllanes 是法罗群岛卡尔斯岛 (Kalsoy) 最北端的村庄，著名的卡鲁尔灯塔 (Kallur Lighthouse) 徒步就在这里。同时，它还是电影《007：无暇赴死》的取景地，甚至还有邦德的墓碑。到了夏季，这里的崖壁是海鹦 (Puffin) 的栖息地，常常可以近距离的观察到成群的海鹦。这一切，使这个常住人口只有十几人的袖珍村落成了法罗群岛最热门的目的地之一。
+
+toc::[]
+
+[#trollanes]
+== 巨魔角
+
+Trøllanes 这个名字由两个部分构成，都是斯堪的纳维亚地名中极其常见的。词头的 _Trølla-_ 指的是北欧传说中的“巨魔”，有时也译作“山妖”；词尾 _-nes_ 的意思是“海岬”或者“海角”，指一块深入海洋的狭长陆地。合起来的 Trøllanes 字面意思就是“巨魔角”。
+
+卡尔斯岛是一个狭长的“竖笛形”岛屿，在 Trøllanes 村所在的山谷北边，就是卡尔斯岛尽头高耸的海岬。
+
+根据法罗群岛的民间传说，很久以前，每年 1 月 6 日的主显节前夜，山里的巨魔会成群结队的下山，闯进山谷中的村子寻欢作乐。每逢这一天，村民们就只好逃到邻村 Mikladalur 避难，等到第二天巨魔们离开才敢回家。
+
+有一年的主显节前夜，村里的一位名叫 Giðja 老妇人年迈体弱，实在无法跟着其他人去邻村避难，只好独自躲在家里。当巨魔闯进她的家里时，她被吓得喊出基督耶稣的名字。没想到，巨魔们闻声停止了狂欢，悻悻地离开了村子，从此再也没有回来过。
+
+为了纪念这件事，从此 Trøllanes 就成了这个村子的名字，也就是“巨魔角”。
+
+.Trøllanes 是法罗群岛卡尔斯岛最北端的一个袖珍村落。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/trollanes-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/trollanes-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/trollanes-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#pronounce-trollanes]
+== 如何发音
+
+法罗语 Trøllanes 的发音是 phonetic:trollanes[lang="fao"]，接近中文“特勒德拉内斯”。其中双写的 _ll_ 是法罗语中最特别的变化之一，读作 [tl] 或者 [dl]。所以，词头的 _Trølla-_ 听起来就像“特勒德拉”。
+
+[#kiosk]
+== 袖珍咖啡馆
+
+Trøllanes 真的是太小了，一目了然。走进村子，靠近海边一侧有一个小售货亭 (Kioskin á Trøllanesi)，这里提供汽水，糖果和一些纪念品。夏季这里就成了一个袖珍咖啡馆，有新鲜制作的华夫饼和咖啡。这个小亭子常被形容为“世界尽头的小亭子”.
+
+.世界尽头的小亭子 (Kioskin á Trøllanesi)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kiosk-trollanes-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kiosk-trollanes-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kiosk-trollanes-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#puffins-cliff]
+== 海鹦观鸟点
+
+走过小售货亭，这里的峡湾崖壁曾经是热门的海鹦观鸟点。现在出于保护海鹦和安全的考虑，已经建起了围栏，不再允许靠近悬崖了。不过，站在围栏边仍然可以远远看到成百上千的海鹦栖息在崖壁之上，只是需要长焦镜头才能看得清楚。
+
+.Trøllanes 海边崖壁栖息着成百上千的海鹦。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/puffin-cliff-trollanes-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/puffin-cliff-trollanes-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/puffin-cliff-trollanes-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#kallur-lighthouse-hike]
+== 徒步卡鲁尔灯塔
+
+卡鲁尔灯塔徒步无疑是卡尔斯岛最大的亮点，和link:{url-vagar}[沃格岛]上的海上悬湖徒步 (Trælanípa) 并列法罗群岛最热门的徒步路线。卡鲁尔灯塔还入选了基于全球数百万游客真实评价选出的link:https://worthajourney.com/lighthouses/kallur-lighthouse/[全球百佳灯塔榜单]。
+
+卡鲁尔灯塔徒步的起点就在 Trøllanes 村口，周围有围栏，入口旁有一栋红色的房子，现在是一家泰式小餐馆，同时也是徒步路线的售票处。徒步所有的亮点都集中在海岬尽头的悬崖之上：
+
+* 卡鲁尔灯塔：法罗群岛的名片之一，无数摄影大片和明信片以这座灯塔为主题，完美的诠释了世界边缘的美。
+* 堡垒峰 (Borgarin)：卡鲁尔灯塔主题的经典的背景。
+* 詹姆斯·邦德的墓碑：电影《007：无暇赴死》中，邦德慷慨赴死的场景是在这里拍摄的，当地人在这里放置了一块墓碑，纪念邦德的落幕。
+* 海鹦观鸟点：趴在悬崖的边上，就可以近距离的观察到很多海鹦。
+
+.卡鲁尔灯塔 (Kallur Lighthouse)。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#getting-to-trollanes]
+== 如何前往 Trøllanes
+
+前往 Trøllanes 村，需要从法罗群岛的第二大城市克拉克斯维克（Klaksvík）乘轮渡登上卡尔斯岛，再换乘 506 路公交车。全程公共交通紧密接驳，不过班次极少，需要严格依据轮渡和公交车的时刻表规划行程。参考我们的攻略：link:{url-kalsoy}[卡尔斯岛一日游]。
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="fo-trollanes" %}
+++++

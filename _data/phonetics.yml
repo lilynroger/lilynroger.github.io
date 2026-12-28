@@ -23,14 +23,18 @@ fao:
     native: "Mikladalur"
     ipa: "/ˈmɪklaˌdɛalʊr/"
     file: "mikladalur.mp3"
-  tjornuvik:
-    native: "Tjørnuvík"
-    ipa: "[t͡ʃʰœtnʊ.vʊiːk]"
-    file: "tjornuvik.mp3"
   saksun:
     native: "Saksun"
     ipa: "/ˈsaksʊn/"
     file: "saksun.mp3"
+  trollanes:
+    native: "Trøllanes"
+    ipa: "[ˈtɹœdlaneːs]"
+    file: "trollanes.mp3"
+  tjornuvik:
+    native: "Tjørnuvík"
+    ipa: "[t͡ʃʰœtnʊ.vʊiːk]"
+    file: "tjornuvik.mp3"
   vagar:
     native: "Vágar"
     ipa: "/ˈvɔːar/"
