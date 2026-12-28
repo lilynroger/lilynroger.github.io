@@ -99,6 +99,42 @@ difficulties:
 routes:
   denmark:
     faroe:
+      kallurin:
+        name: 卡鲁尔灯塔 (Kallur Lighthouse)
+        names:
+          - value: Kallurin
+            language: Faroese
+            language_tag: fo
+        type:
+          value: out_and_back
+        difficulty:
+          value: medium
+          system: faroe
+        elevation_gain:
+          value: 200
+          unit: m
+          round_trip: true
+        elevation_loss:
+          value: 200
+          unit: m
+          round_trip: true
+        distance:
+          value: 5
+          unit: km
+          round_trip: true
+        estimated_time:
+          min: 1.5
+          max: 2.5
+          unit: h
+          round_trip: true
+        season:
+          year_round: true
+        links:
+          vvtf:
+            url: https://visitfaroeislands.com/en/whatson/places/place/kallurin0
+            title: Kallurin
+            publisher: visitfaroeislands.com
+
       trollkonufingur:
         name: 女巫手指 (Trøllkonufingur)
         names:

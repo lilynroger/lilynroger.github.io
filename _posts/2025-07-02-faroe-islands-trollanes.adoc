@@ -1,7 +1,7 @@
 ---
 image:
   path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/james-bond-tombstone-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif
-  alt: 法罗群岛卡尔斯岛上的 Trøllanes 北部、卡鲁尔灯塔附近的 007 詹姆斯·邦德墓碑。
+  alt: 法罗群岛卡尔斯岛上的 Trøllanes 北部、卡卢尔灯塔附近的 007 詹姆斯·邦德墓碑。
   width: 1200
   height: 900
   sources:
@@ -10,23 +10,25 @@ image:
 layout: article
 categories: posts
 date: 2025-07-02 11:00:00 +0100
-last_modified_at: 2026-12-28 09:30:00 +0800
+last_modified_at: 2026-12-28 22:00:00 +0800
 tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
 tagline: 法罗群岛最美村落系列
-description: 法罗群岛 Trøllanes 攻略：卡尔斯岛巨魔角、卡鲁尔灯塔（Kallur Lighthouse）徒步、007 邦德墓碑、海鹦观鸟，附地名发音与前往交通指南。
+description: 法罗群岛 Trøllanes 攻略：卡尔斯岛巨魔角、卡卢尔灯塔（Kallur Lighthouse）徒步、007 邦德墓碑、海鹦观鸟，附地名发音与前往交通指南。
 map: true
 phonetic: true
 ---
-= 法罗群岛的巨魔角 Trøllanes：卡鲁尔灯塔徒步、007 邦德墓碑和海鹦观鸟
+= 法罗群岛的巨魔角 Trøllanes：卡卢尔灯塔徒步、007 邦德墓碑和海鹦观鸟
 :page-liquid: true
 :toc: macro
 :toclevels: 2
 :sectnums:
 :imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/
+:url-kallur-lighthouse-hike: {% post_url 2025-07-02-faroe-islands-kallur-lighthouse-hike %}
 :url-kalsoy: {% post_url 2025-07-02-day-trip-to-kalsoy %}
 :url-vagar: {% post_url 2025-06-29-one-day-road-trip-on-vagar-island %}
 
-Trøllanes 是法罗群岛卡尔斯岛 (Kalsoy) 最北端的村庄，著名的卡鲁尔灯塔 (Kallur Lighthouse) 徒步就在这里。同时，它还是电影《007：无暇赴死》的取景地，甚至还有邦德的墓碑。到了夏季，这里的崖壁是海鹦 (Puffin) 的栖息地，常常可以近距离的观察到成群的海鹦。这一切，使这个常住人口只有十几人的袖珍村落成了法罗群岛最热门的目的地之一。
+
+Trøllanes 是法罗群岛卡尔斯岛 (Kalsoy) 最北端的村庄，著名的卡卢尔灯塔 (Kallur Lighthouse) 徒步就在这里。同时，它还是电影《007：无暇赴死》的取景地，甚至还有邦德的墓碑。到了夏季，这里的崖壁是海鹦 (Puffin) 的栖息地，可以近距离观察成群的海鹦。这一切，使这个常住人口只有十几人的袖珍村落成了法罗群岛最热门的目的地之一。
 
 toc::[]
 
@@ -49,7 +51,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 [#pronounce-trollanes]
 == 如何发音
 
-法罗语 Trøllanes 的发音是 phonetic:trollanes[lang="fao"]，接近中文“特勒德拉内斯”。其中双写的 _ll_ 是法罗语中最特别的变化之一，读作 [tl] 或者 [dl]。所以，词头的 _Trølla-_ 听起来就像“特勒德拉”。
+法罗语 Trøllanes 的发音是 phonetic:trollanes[lang="fao"]，接近中文“特勒德拉内斯”。其中双写的 _ll_ 是法罗语中最特别的变化之一，发音接近 [tl] 和 [dl]。所以，词头的 _Trølla-_ 听起来就像“特勒德拉”。
 
 [#kiosk]
 == 袖珍咖啡馆
@@ -68,18 +70,20 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/puffin-cliff-trollanes-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/puffin-cliff-trollanes-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/puffin-cliff-trollanes-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
 
 [#kallur-lighthouse-hike]
-== 徒步卡鲁尔灯塔
+== 卡卢尔灯塔徒步
 
-卡鲁尔灯塔徒步无疑是卡尔斯岛最大的亮点，和link:{url-vagar}[沃格岛]上的海上悬湖徒步 (Trælanípa) 并列法罗群岛最热门的徒步路线。卡鲁尔灯塔还入选了基于全球数百万游客真实评价选出的link:https://worthajourney.com/lighthouses/kallur-lighthouse/[全球百佳灯塔榜单]。
+卡卢尔灯塔徒步无疑是卡尔斯岛最大的亮点，和link:{url-vagar}[沃格岛]上的海上悬湖徒步 (Trælanípa) 并列法罗群岛最热门的徒步路线。卡卢尔灯塔还入选了基于全球数百万游客真实评价选出的link:https://worthajourney.com/lighthouses/kallur-lighthouse/[全球百佳灯塔榜单]。
 
-卡鲁尔灯塔徒步的起点就在 Trøllanes 村口，周围有围栏，入口旁有一栋红色的房子，现在是一家泰式小餐馆，同时也是徒步路线的售票处。徒步所有的亮点都集中在海岬尽头的悬崖之上：
+卡卢尔灯塔徒步的起点就在 Trøllanes 村口，周围有围栏，入口旁有一栋红色的房子，现在是一家泰式小餐馆，同时也是徒步路线的售票处。徒步所有的亮点都集中在海岬尽头的悬崖之上：
 
-* 卡鲁尔灯塔：法罗群岛的名片之一，无数摄影大片和明信片以这座灯塔为主题，完美的诠释了世界边缘的美。
-* 堡垒峰 (Borgarin)：卡鲁尔灯塔主题的经典的背景。
+* 卡卢尔灯塔：法罗群岛的名片之一，无数摄影大片和明信片以这座灯塔为主题，完美的诠释了世界边缘的美。
+* 堡垒峰 (Borgarin)：卡卢尔灯塔主题的经典的背景。
 * 詹姆斯·邦德的墓碑：电影《007：无暇赴死》中，邦德慷慨赴死的场景是在这里拍摄的，当地人在这里放置了一块墓碑，纪念邦德的落幕。
 * 海鹦观鸟点：趴在悬崖的边上，就可以近距离的观察到很多海鹦。
 
-.卡鲁尔灯塔 (Kallur Lighthouse)。
+详细的信息可以参考我们的link:{url-kallur-lighthouse-hike}[卡卢尔灯塔徒步攻略]。
+
+.卡卢尔灯塔 (Kallur Lighthouse)。
 image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-trollanes/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
 
 [#getting-to-trollanes]

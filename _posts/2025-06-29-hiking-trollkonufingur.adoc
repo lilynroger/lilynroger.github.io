@@ -13,7 +13,7 @@ categories: posts
 date: 2025-06-29 12:00:00 +0100
 last_modified_at: 2026-11-24 08:15:00 +0800
 tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛, 运动, 徒步]
-tagline: 法罗群岛也有入门难度的免费徒步
+tagline: 法罗群岛徒步系列
 description: 法罗语 Trøllkonufingur 直译是“女巨魔的手指”，常被叫做“女巫手指”。它是在法罗群岛沃格岛 (Vágar) 东南海岸悬崖边上的一座标志性的海蚀柱。这篇攻略介绍如何徒步前往它的观景点。
 ---
 = 徒步法罗群岛：沃格岛的女巫手指海蚀柱 (Trøllkonufingur) 

@@ -1,0 +1,134 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-1200.avif
+  alt: 法罗群岛卡尔斯岛最北端的卡卢尔灯塔 (Kallur Lighthouse)。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-trollanes-kalsoy-faroe-islands-4x3-2400.avif 2400w
+
+layout: article
+categories: posts
+date: 2025-07-02 12:00:00 +0100
+last_modified_at: 2026-12-28 22:00:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛, 徒步]
+tagline: 法罗群岛徒步系列
+description: 卡卢尔灯塔（卡鲁尔灯塔，Kallur Lighthouse）徒步攻略：打卡007邦德墓碑和巨人与女巫海蚀柱，附摄影、海鹦观鸟、地名发音与如何前往交通指南。
+map: true
+phonetic: true
+---
+= 法罗群岛徒步：卡卢尔灯塔 (Kallur Lighthouse)
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/
+:url-kalsoy: {% post_url 2025-07-02-day-trip-to-kalsoy %}
+:url-trollanes: {% post_url 2025-07-02-faroe-islands-trollanes %}
+:url-vagar: {% post_url 2025-06-29-one-day-road-trip-on-vagar-island %}
+
+**卡卢尔灯塔** (Kallur Lighthouse) 徒步是我们最喜欢的法罗群岛徒步路线，位于**卡尔斯岛** (Kalsoy) 最北端的 Trøllanes 村。核心看点是孤立于海岬尽头的红白小灯塔，以**巨人与女巫** (Risin og Kellingin) 海蚀柱为背景的山脊，和为电影《007：无暇赴死》设立的詹姆斯·邦德墓碑。不仅这些，这里的崖壁还是海鹦 (Puffin) 的夏季栖息地，可以近距离观察成群的海鹦。
+
+卡卢尔灯塔和link:{url-vagar}[沃格岛]上的海上悬湖徒步 (Trælanípa) 并列法罗群岛最热门的徒步路线，都入选了基于数百万游客真实评价选出的link:https://worthajourney.com/coastal-walks/#kallur-lighthouse-hike[全球百佳海岸徒步榜单]。卡卢尔灯塔甚至还挤进了link:https://worthajourney.com/lighthouses/kallur-lighthouse/[全球百佳灯塔 2026 榜单]的前五。
+
+toc::[]
+
+[#quick-facts]
+== 徒步基本信息
+
+卡卢尔灯塔徒步的基本信息如下：
+
+++++
+{% include hike-route-facts.html route=site.data.hikes.routes.denmark.faroe.kallurin %}
+++++
+
+值得一提的是，因为卡尔斯岛上的公共交通是有固定的时间表的。乘坐公交车来开始徒步，到下午回程的公交车之间，有两个小时以上的时间。虽然徒步本身不需要这么多时间，但是太快下来等车也没必要。所以，你可以悠闲地在灯塔附近多拍些照片，卡着公交车的时间回来。具体的行程安排，参考我们的攻略：link:{url-kalsoy}[卡尔斯岛一日游]。
+
+[#kallur-faroese]
+== 卡卢尔灯塔
+
+卡卢尔灯塔建于 1927 年，矗立在垂直落差约 200 米的玄武岩峭壁海岬之上，是卡尔斯岛乃至整个法罗群岛最具代表性的地标之一。
+
+灯塔的名字 Kallur 在法罗语中的意思是“男人”，特别是”年长的男人“；它所在的卡尔斯岛的法罗语名字 Kalsoy 的字面意思正是“男人岛”，相互呼应。当地人常用另一个拼写 Kallurin 来特指这座灯塔，以及灯塔所在的海岬。
+
+**如何发音：**法罗语 Kallur 的发音是 phonetic:kallur[lang="fao"]，接近中文的“卡特卢尔”。其中双写的 _ll_ 是法罗语中最特别的变化之一，读作 [tl] 或者 [dl]。“卡卢尔灯塔”是基于英语 Kallur Lighthouse 翻译而来的。值得一提的是，目前另一个翻译“卡鲁尔灯塔”可能更为常见。不过按照外语地名汉字译写规范，字母组合 _lu_ 应该译为“卢”，而 _ru_ 才对应“鲁”。我们坚持采用“卡卢尔灯塔”这一翻译。
+
+[#trailhead]
+== 徒步起点
+
+卡卢尔灯塔徒步的起点就在卡尔斯岛最北端的袖珍村落 link:{url-trollanes}[Trøllanes] 中。起点周围有围栏，入口旁有一栋红色的房子，现在是一家泰式小餐馆，同时也是徒步的售票处。
+
+和法罗群岛其他很多徒步一样，卡卢尔灯塔徒步也需要支付不菲的徒步费，每人 200 丹麦克朗。有关法罗群岛的徒步费，可以参考官方旅游推广机构的网站: https://visitfaroeislands.com/en/see-do/activities/hiking/hiking-fees[Hiking Fees in the Faroe Islands]。
+
+.卡卢尔灯塔徒步起点的餐馆和售票处。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-trailhead-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-trailhead-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-trailhead-4x3-2400.avif 2400w"]
+
+[#trail]
+== 徒步路线
+
+卡卢尔灯塔徒步路线不算困难，全程基本上都是走在草坡上。我们去的那天天气很好，所以步道的状况也很不错。不过，如果是下雨天，或者雨后，步道会变得异常泥泞湿滑。
+
+.卡卢尔灯塔徒步步道。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-trail-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-trail-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-trail-4x3-2400.avif 2400w"]
+
+沿着步道一直走上海岬尽头的山脊和悬崖之上。接近山脊时，有一些不那么清晰的岔路，不过不要紧，地标都在视野之内。建议先上到山脊上左手边靠近山峰的一侧，这里略高，詹姆斯·邦德墓碑就在这。之后可以沿山脊下到灯塔，接着是灯塔周围的观景点，最后下山回到村里。
+
+.卡卢尔灯塔所在的海岬山脊。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-ridge-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-ridge-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/kallur-lighthouse-hike-ridge-4x3-2400.avif 2400w"]
+
+[#james-bond-headstone]
+== 詹姆斯·邦德的墓碑
+
+如果你是 007 系列电影的影迷，卡卢尔灯塔徒步有给你的额外奖励。在电影《007：无暇赴死》的结局中，丹尼尔·克雷格版的邦德“牺牲”的场景就是在这里拍摄的。当地人为此在这里设立了詹姆斯·邦德的纪念墓碑，成了极其热门的打卡地。
+
+.詹姆斯·邦德的墓碑。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/james-bond-tombstone-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/james-bond-tombstone-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/james-bond-tombstone-kallur-lighthouse-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#puffins-cliff]
+== 海鹦观鸟点
+
+海鹦是我们格外喜欢卡卢尔灯塔徒步的原因。在詹姆斯·邦德墓碑旁边的崖壁是海鹦的夏季栖息地。趴在悬崖的边上，就可以近距离观察到很多忙忙碌碌的海鹦。
+
+.卡卢尔灯塔附近的海鹦。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/puffin-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/puffin-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/puffin-kallur-lighthouse-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#borgarin-viewpoint]
+== 堡垒峰观景点
+
+卡卢尔灯塔山脊上的那座高耸的山峰是**博加林峰** (Borgarin)，直译就是**堡垒峰**。森严的堡垒峰是拍摄卡卢尔灯塔经典背景，最佳的拍摄点在越过灯塔向下的山脊尽头，也就是我们的交互式地图中标记出来的**堡垒峰观景点**那里。
+
+可惜我们去的时候，灯塔后的陡峭步道因为前几日的降雨封闭了。虽然还是有人不顾警告越过隔离，我们老老实实地放弃了去另一端拍摄的打算。所以，我们只拍到了孤零零的堡垒峰。
+
+堡垒峰这名字是不是还挺形象？
+
+.博加林峰 (Borgarin) 直译就是堡垒峰。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/borgarin-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/borgarin-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/borgarin-kallur-lighthouse-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#risin-og-kellingin-viewpoint]
+== 巨人与女巫海蚀柱观景点
+
+沿着灯塔东侧另一条狭长的悬崖山脊走到尽头, 就是我们的交互式地图中标记出来的**巨人与女巫海蚀柱观景点**。
+
+.沿着狭长山脊可以走到卡卢尔灯塔东北方的巨人与女巫海蚀柱观景点。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/risin-og-kellingin-viewpoint-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/risin-og-kellingin-viewpoint-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/risin-og-kellingin-viewpoint-kallur-lighthouse-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+前景是卡卢尔灯塔和海岬山脊的弧线。背景中东岛和更远处主岛的海岸悬崖层层叠叠，那对著名的巨人与女巫 (Risin og Kellingin) 海蚀柱耸立在悬崖边的大洋中。如果灯塔身后的步道没有关闭，同伴可以下到步道的凹处，人物的剪影在远处苍凉雄伟的悬崖和峡湾背景中，构成卡卢尔灯塔最震撼的画面。
+
+这个观景点距离灯塔和山脊直线距离有 200 米远，要拍出完美的画面，需要足够的长焦。我们的手机尽全力也只能拍到下面这样了。
+
+.卡卢尔灯塔和巨人与女巫海蚀柱同框。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/risin-og-kellingin-behind-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/risin-og-kellingin-behind-kallur-lighthouse-kalsoy-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-kallur-lighthouse-hike/risin-og-kellingin-behind-kallur-lighthouse-kalsoy-faroe-islands-4x3-2400.avif 2400w"]
+
+[#getting-to-trollanes]
+== 如何前往徒步起点
+
+前往卡卢尔灯塔徒步起点所在的 Trøllanes 村，需要从法罗群岛的第二大城市克拉克斯维克（Klaksvík）乘轮渡登上卡尔斯岛，再换乘 506 路公交车。全程公共交通紧密接驳，不过班次极少，需要严格依据轮渡和公交车的时刻表规划行程。参考我们的攻略：link:{url-kalsoy}[卡尔斯岛一日游]。
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="fo-kallurin" %}
+++++

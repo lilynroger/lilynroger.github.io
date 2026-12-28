@@ -1,0 +1,151 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kallur Lighthouse",
+        "osm_id": "node/719113406",
+        "man_made": "lighthouse",
+        "description": "卡鲁尔灯塔，法罗群岛卡尔斯岛 (Kalsoy) 最北端的一座红白相间灯塔，建于 1927 年，矗立在垂直落差约 200 米的海岬悬崖之上，周边可远眺邻近岛屿及巨人与女巫海蚀柱。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8115903,
+          62.3702208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Borgarin Viewpoint",
+        "description": "堡垒峰 (Borgarin) 观景点，可以拍摄以卡鲁尔灯塔为前景，堡垒峰为背景的经典画面。",
+        "osm_id": "node/5658231134",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8125956,
+          62.3708697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Risin og Kellingin Viewpoint",
+        "description": "巨人与女巫 (Risin og Kellingin) 海蚀柱观景点，可以远摄以卡鲁尔灯塔和山脊为中景，巨人与女巫为远景的经典大片画面。",
+        "osm_id": "node/5658230369",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8069993,
+          62.3715436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "James Bond",
+        "description": "詹姆斯·邦德的墓碑，当地人为纪念《007：无暇赴死》结局中丹尼尔·克雷格版邦德在此地“牺牲”而立的玄武岩纪念碑。",
+        "osm_id": "node/9811875109",
+        "historic": "memorial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8112820,
+          62.3682921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Borgarin",
+        "description": "詹姆斯·邦德的墓碑，当地人为纪念《007：无暇赴死》结局中丹尼尔·克雷格版邦德在此地“牺牲”而立的玄武岩纪念碑。",
+        "osm_id": "node/302103833",
+        "natural": "peak",
+        "ele": 537
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.8111593, 
+          62.3620830
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Klaksvík",
+        "osm_id": "node/6640896182",
+        "osm_tags": "amenity=ferry_terminal, public_transport=station",
+        "description": "克拉克斯维克码头，位于法罗群岛第二大城镇克拉克斯维克，是搭乘 56 路渡轮前往卡尔斯岛（Kalsoy）的出发码头。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.58929,
+          62.23027
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kalsoy",
+        "name_local": "Syðradalur Ferry Terminal (Kalsoy)",
+        "osm_id": "node/1632539646",
+        "osm_tags": "amenity=ferry_terminal, public_transport=station",
+        "description": "卡尔斯岛码头，位于卡尔斯岛 (Kalsoy) 南端 Syðradalur 村，是登岛自驾或换乘 506 路公交的唯一门户。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.66449,
+          62.24632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mikladalur",
+        "osm_id": "node/29023772",
+        "osm_tags": "place=village",
+        "description": "卡尔斯岛上最大的村庄，坐落在东岸壮丽的冰斗山谷中，以传统草皮屋顶民居、白墙红顶教堂及海岸边的“海豹女” (Kópakonan) 青铜雕像闻名。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.76608,
+          62.33519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trøllanes",
+        "osm_id": "node/29023815",
+        "osm_tags": "place=village",
+        "description": "卡尔斯岛上最北端的袖珍村落，是前往卡卢尔灯塔（Kallur Lighthouse）悬崖徒步的起点。"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.78747,
+          62.36129
+        ]
+      }
+    }
+  ]
+}

@@ -3,6 +3,10 @@ fao:
     native: "Eiði"
     ipa: "/ˈaiːjɪ/"
     file: "eidi.mp3"
+  kallur:
+    native: "Kallur"
+    ipa: "/ˈkatlʊɹ/"
+    file: "kallur.mp3"
   funningur:
     native: "Funningur"
     ipa: "/ˈfʊnːɪŋkʊɹ/"
