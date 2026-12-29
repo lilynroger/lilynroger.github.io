@@ -303,15 +303,163 @@ article,
 .article {
 
   --spacer-paragraph: 1.5rem;
+  --article-grid-gap: clamp(0.5rem, 1.5vw, 1.5rem);
 
   .article-header {
     margin-bottom: 2.5rem;
   }
 
   .article-body {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--article-grid-gap);
     font-size: 1.125rem;
     line-height: 1.75;
+    width: 100%;
+    margin-inline: auto;
   }
+
+  .article-body > *,
+  .article-body .sect1 > *,
+  .article-body .sect2 > *,
+  .article-body .sect3 > *,
+  .article-body .sect4 > *,
+  .article-body .sect5 > *,
+  .article-body .sect6 > *,
+  .article-body .sectionbody > * {
+    grid-column: 2 / 12;
+    min-width: 0;
+    width: 100%;
+    max-width: 48rem;
+    justify-self: center;
+  }
+
+  .article-body > #preamble,
+  .article-body .sect1,
+  .article-body .sect2,
+  .article-body .sect3,
+  .article-body .sect4,
+  .article-body .sect5,
+  .article-body .sect6,
+  .article-body .sectionbody {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--article-grid-gap);
+    width: 100%;
+    max-width: none;
+    justify-self: stretch;
+  }
+
+  .article-body .imageblock.image-wide {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--article-grid-gap);
+    max-width: none;
+  }
+
+  .article-body .imageblock {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--article-grid-gap);
+  }
+
+  .article-body .imageblock.image-bleed {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--article-grid-gap);
+    max-width: none;
+  }
+
+  .imageblock > .figure {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    width: 100%;
+    margin: 0;
+  }
+
+  .imageblock > .figure > .content {
+    grid-column: 1 / -1;
+  }
+
+  .imageblock > .figure > figcaption {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 48rem;
+    margin-top: 0.75rem;
+    justify-self: center;
+  }
+
+  .article-body .imageblock.image-wide > .figure > figcaption,
+  .article-body .imageblock.image-bleed > .figure > figcaption {
+    grid-column: 2 / 12;
+  }
+
+  &.article {
+    display: grid;
+    grid-template-columns: minmax(1rem, 1fr) minmax(0, 80rem) minmax(1rem, 1fr);
+    padding-block: 1.5rem;
+  }
+
+  .article-footer {
+    grid-column: 2;
+    width: 100%;
+    justify-self: center;
+  }
+
+  .article-header {
+    grid-column: 1 / -1;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--article-grid-gap);
+  }
+
+  .article-header .article-image {
+    grid-column: 1 / -1;
+    min-width: 0;
+    width: 100%;
+    max-width: 80rem;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--article-grid-gap);
+    justify-self: center;
+  }
+
+  .article-header .article-image > figure > figcaption {
+    grid-column: 2 / 12;
+  }
+
+  .article-header .article-title {
+    grid-column: 2 / 12;
+    width: 100%;
+    max-width: 48rem;
+    justify-self: center;
+    margin-block: 2.5rem;
+  }
+
+  .article-post-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+  }
+
+  .article-post-nav__link {
+    min-width: 0;
+    text-decoration: none;
+  }
+
+  .article-post-nav__link--next {
+    grid-column: 2;
+    text-align: right;
+  }
+
   // 增加段落呼吸感和提升长文易读性
   :where(p, ul, ol) {
     margin-bottom: var(--spacer-paragraph);
@@ -381,12 +529,10 @@ article,
   .figure {
     /* 覆盖 Bootstrap 默认的 inline-block 定义 */
     display: block;
-
-    /* 与段落间距保持一致 */
-    margin-bottom: var(--spacer-paragraph);
+    width: 100%;
   }
 
-  .figure .content {
+  .article-image .content {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -408,8 +554,21 @@ article,
   }
 
   .figure-caption {
+    font-size: 1rem;
     padding: 0 0 0 1em;
     border-left: 3px solid #FFC107;
+  }
+
+  .article-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .article-body .imageblock img {
+    display: block;
+    width: 100%;
+    height: auto;
   }
 
   .icon img {
@@ -418,6 +577,64 @@ article,
     width: auto; // 宽度自动缩放
     vertical-align: -0.125em; // 微调图标文字对齐
     fill: currentColor; // 图标颜色继承文本颜色
+  }
+
+  @media (min-width: 992px) {
+    .article-header .article-title,
+    .article-header .article-image > figure > figcaption {
+      grid-column: 3 / 11;
+    }
+
+    .article-body > *,
+    .article-body .sect1 > *,
+    .article-body .sect2 > *,
+    .article-body .sect3 > *,
+    .article-body .sect4 > *,
+    .article-body .sect5 > *,
+    .article-body .sect6 > *,
+    .article-body .sectionbody > * {
+      grid-column: 3 / 11;
+    }
+
+    .article-body > #preamble,
+    .article-body .sect1,
+    .article-body .sect2,
+    .article-body .sect3,
+    .article-body .sect4,
+    .article-body .sect5,
+    .article-body .sect6,
+    .article-body .sectionbody {
+      grid-column: 1 / -1;
+    }
+
+    .article-body .imageblock.image-wide {
+      grid-template-columns: repeat(10, minmax(0, 1fr));
+      grid-column: 2 / 12;
+      column-gap: var(--article-grid-gap);
+      max-width: 60.5rem;
+    }
+
+    .article-body .imageblock.image-wide > .figure > figcaption {
+      grid-column: 2 / 10;
+    }
+
+    .article-body .imageblock.image-bleed {
+      grid-column: 1 / -1;
+    }
+
+    .article-body .imageblock.image-bleed > .figure > figcaption {
+      grid-column: 3 / 11;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .article-post-nav {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .article-post-nav__link--next {
+      grid-column: 1;
+    }
   }
 
   span.image img {

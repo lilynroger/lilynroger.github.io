@@ -1,107 +1,90 @@
 ---
 layout: skeleton
 ---
-<main class="container p-4" aria-label="Content">
-  <div class="row justify-content-center">
-    <div class="col-12 col-md-10 col-lg-8">
-
-      <article class="article" itemscope itemtype="http://schema.org/BlogPosting">
-
-        <header class="article-header">
-          <div class="article-image mb-5 imageblock">
-            <figure class="figure mx-auto">
-              <div class="content">
-                <picture>
-                  {%- if page.image.sources -%}
-                  {%- for source in page.image.sources -%}
-                  <source {% if source.media %} media="{{ source.media }}" {% endif %} {% if source.sizes %}
-                    sizes="{{ source.sizes }}" {% endif %} srcset="{{ source.srcset }}" />
-                  {%- endfor -%}
-                  {%- endif -%}
-                  <img src="{{ page.image.path }}" class="figure-img img-fluid" alt="{{ page.image.alt }}"
-                    width="{{ page.image.width }}" height="{{ page.image.height }}" />
-                </picture>
-                <button class="lr-lightbox-trigger" type="button" aria-label="放大图片" aria-haspopup="dialog">
-                  <svg class="lr-lightbox-trigger__icon" aria-hidden="true" height="1em" role="presentation"
-                    viewBox="0 0 48 48" width="1em" xmlns="http://www.w3.org/2000/svg" data-icon="view-fullscreenEnter">
-                    <path fill="currentColor"
-                      d="M6.48 11.24V16h3.04V9.52H16V6.48H6.48v4.76M32 8v1.52h6.48V16h3.04V6.48H32V8M6.48 36.76v4.76H16v-3.04H9.52V32H6.48v4.76m32-1.52v3.24H32v3.04h9.52V32h-3.04v3.24">
-                    </path>
-                  </svg>
-                </button>
-              </div>
-              <figcaption class="title figure-caption">{{page.image.alt}}</figcaption>
-            </figure>
-          </div>
-
-          <div class="article-title my-5">
-
-            {% include article-trip-destination-chips.html %}
-
-            <h1 itemprop="name headline">
-              {{ page.title }}
-            </h1>
-            <div class="text-body-secondary small article-metadata">
-              {%- assign date_format = site.date_format | default: "%b %-d, %Y" -%}
-              <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-                {{ page.date | date: date_format }}
-              </time>
-              {%- if page.last_modified_at -%}
-              <span class="fst-italic">
-                <span>更新: </span>
-                <time class="dt-modified" datetime="{{ page.last_modified_at | date_to_xmlschema }}"
-                  itemprop="dateModified">
-                  {{ page.last_modified_at | date: date_format }}
-                </time>
-              </span>
+<main class="article-page" aria-label="Content">
+  <article class="article" itemscope itemtype="http://schema.org/BlogPosting">
+    <header class="article-header">
+      <div class="article-image imageblock">
+        <figure class="figure">
+          <div class="content">
+            <picture>
+              {%- if page.image.sources -%}
+              {%- for source in page.image.sources -%}
+              <source {% if source.media %} media="{{ source.media }}" {% endif %} {% if source.sizes %}
+                sizes="{{ source.sizes }}" {% endif %} srcset="{{ source.srcset }}" />
+              {%- endfor -%}
               {%- endif -%}
-              {%- if page.author -%}
-              <span itemprop="author" itemscope itemtype="http://schema.org/Person">
-                <span itemprop="name">{{page.author}}</span>
-              </span>
-              {%- endif -%}
-            </div>
+              <img src="{{ page.image.path }}" alt="{{ page.image.alt }}" width="{{ page.image.width }}"
+                height="{{ page.image.height }}" />
+            </picture>
+            <button class="lr-lightbox-trigger" type="button" aria-label="放大图片" aria-haspopup="dialog">
+              <svg class="lr-lightbox-trigger__icon" aria-hidden="true" height="1em" role="presentation"
+                viewBox="0 0 48 48" width="1em" xmlns="http://www.w3.org/2000/svg" data-icon="view-fullscreenEnter">
+                <path fill="currentColor"
+                  d="M6.48 11.24V16h3.04V9.52H16V6.48H6.48v4.76M32 8v1.52h6.48V16h3.04V6.48H32V8M6.48 36.76v4.76H16v-3.04H9.52V32H6.48v4.76m32-1.52v3.24H32v3.04h9.52V32h-3.04v3.24">
+                </path>
+              </svg>
+            </button>
           </div>
+          <figcaption class="figure-caption">
+            <div class="title">{{ page.image.alt }}</div>
+          </figcaption>
+        </figure>
+      </div>
 
-        </header>
+      <div class="article-title">
+        {% include article-trip-destination-chips.html %}
 
-        <div class="article-body" itemprop="articleBody">
-          {{ content }}
+        <h1 itemprop="name headline">
+          {{ page.title }}
+        </h1>
+        <div class="text-body-secondary small article-metadata">
+          {%- assign date_format = site.date_format | default: "%b %-d, %Y" -%}
+          <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+            {{ page.date | date: date_format }}
+          </time>
+          {%- if page.last_modified_at -%}
+          <span class="fst-italic">
+            <span>更新: </span>
+            <time class="dt-modified" datetime="{{ page.last_modified_at | date_to_xmlschema }}"
+              itemprop="dateModified">
+              {{ page.last_modified_at | date: date_format }}
+            </time>
+          </span>
+          {%- endif -%}
+          {%- if page.author -%}
+          <span itemprop="author" itemscope itemtype="http://schema.org/Person">
+            <span itemprop="name">{{page.author}}</span>
+          </span>
+          {%- endif -%}
         </div>
+      </div>
+    </header>
 
-        <footer class="article-footer">
-
-          <!-- 旅行和目的地导航 -->
-          {% include article-trip-destination.html %}
-
-          <nav class="pt-4 mt-5">
-            <div class="row g-3">
-              <!-- 上一篇 -->
-              <div class="col-12 col-md-6">
-                {% if page.previous %}
-                <a href="{{ page.previous.url | relative_url }}"
-                  class="nav-card btn d-flex flex-column align-items-start p-3 h-100 text-start bg-body-tertiary text-body">
-                  <small class="mb-1">&laquo; 上一篇</small>
-                  <span>{{ page.previous.title }}</span>
-                </a>
-                {% endif %}
-              </div>
-              <!-- 下一篇 -->
-              <div class="col-12 col-md-6 text-md-end">
-                {% if page.next %}
-                <a href="{{ page.next.url | relative_url }}"
-                  class="nav-card btn d-flex flex-column align-items-md-end p-3 h-100 text-md-end text-start bg-body-tertiary text-body">
-                  <small class="mb-1">下一篇 &raquo;</small>
-                  <span>{{ page.next.title }}</span>
-                </a>
-                {% endif %}
-              </div>
-            </div>
-          </nav>
-        </footer>
-      </article>
-
+    <div class="article-body" itemprop="articleBody">
+      {{ content }}
     </div>
-  </div>
+
+    <footer class="article-footer">
+      {% include article-trip-destination.html %}
+
+      <nav class="article-post-nav" aria-label="文章导航">
+        {% if page.previous %}
+        <a href="{{ page.previous.url | relative_url }}"
+          class="article-post-nav__link nav-card btn d-flex flex-column align-items-start p-3 h-100 text-start bg-body-tertiary text-body">
+          <small class="mb-1">&laquo; 上一篇</small>
+          <span>{{ page.previous.title }}</span>
+        </a>
+        {% endif %}
+        {% if page.next %}
+        <a href="{{ page.next.url | relative_url }}"
+          class="article-post-nav__link article-post-nav__link--next nav-card btn d-flex flex-column align-items-md-end p-3 h-100 text-md-end text-start bg-body-tertiary text-body">
+          <small class="mb-1">下一篇 &raquo;</small>
+          <span>{{ page.next.title }}</span>
+        </a>
+        {% endif %}
+      </nav>
+    </footer>
+  </article>
 </main>
 <script src="{{ '/assets/js/article-lightbox.js' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M%S' }}" defer></script>
