@@ -14,7 +14,7 @@ layout: skeleton
                 sizes="{{ source.sizes }}" {% endif %} srcset="{{ source.srcset }}" />
               {%- endfor -%}
               {%- endif -%}
-              <img src="{{ page.image.path }}" alt="{{ page.image.alt }}" width="{{ page.image.width }}"
+              <img class="figure-img" src="{{ page.image.path }}" alt="{{ page.image.alt }}" width="{{ page.image.width }}"
                 height="{{ page.image.height }}" />
             </picture>
             <button class="lr-lightbox-trigger" type="button" aria-label="放大图片" aria-haspopup="dialog">
