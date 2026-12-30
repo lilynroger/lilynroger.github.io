@@ -1,4 +1,8 @@
 fao:
+  bour:
+    native: "Bøur"
+    ipa: "[ˈpøːvʊɹ]"
+    file: "bour.mp3"
   eidi:
     native: "Eiði"
     ipa: "/ˈaiːjɪ/"

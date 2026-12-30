@@ -1,0 +1,70 @@
+---
+image:
+  path: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-4x3-1200.avif
+  alt: 法罗群岛沃格岛的伯沃尔 (Bøur) 村。
+  width: 1200
+  height: 900
+  sources:
+    - srcset: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-4x3-2400.avif 2400w
+
+layout: article
+categories: posts
+date: 2025-06-29 08:30:00 +0100
+last_modified_at: 2026-12-30 13:00:00 +0800
+tags: [2025-Lofoten-Faroe, 欧洲, 北欧, 斯堪的纳维亚, 丹麦, 法罗群岛]
+tagline: 法罗群岛最美村落系列
+description: 法罗群岛 Bøur 村攻略：探访传统草皮屋顶木屋和百年教堂，眺望尖峰岛 Tindhólmur 和拱门海蚀柱 Drangarnir，附地名发音、住宿和交通指南。
+map: true
+phonetic: true
+---
+= 法罗群岛的 Bøur 村：草顶木屋、尖峰岛和拱门海蚀柱
+:page-liquid: true
+:toc: macro
+:toclevels: 2
+:sectnums:
+:imagesdir: https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/
+:url-vagar: {% post_url 2025-06-29-one-day-road-trip-on-vagar-island %}
+:url-gasadalur: {% post_url 2025-07-02-faroe-islands-gasadalur %}
+
+Bøur 是位于法罗群岛link:{url-vagar}[沃格岛 (Vágar)] 西侧的三个村落之一，在link:{url-gasadalur}[戈萨达鲁尔村 (Gásadalur)] 和瑟沃格 (Sørvágur) 之间。凭借经典的草顶木屋和峡湾中的尖峰岛与拱门海蚀柱同框的绝美全景，这里成为法罗群岛最具标志性的明信片打卡地之一。
+
+法罗语 Bøur 的发音是 phonetic:bour[lang="fao"]，接近中文“伯沃尔”。它的字面意思就是“定居点”和“农庄”，有点缺乏辨识度。因为目前还没有被普遍采纳的规范译名，在口语交流中，我们就称之为“伯沃尔村”，简化称之为“伯尔村”也不错。在文章中，则使用法罗语 Bøur 原文。
+
+.Bøur 村紧邻峡湾的草皮屋顶（Turf roof）木屋和小花园。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-garden-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-garden-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-garden-4x3-2400.avif 2400w"]
+
+Bøur 村是非常古老的定居点，至少在维京时期就已经有人居住在这里了。村子就建在瑟沃格峡湾 (Sørvágsfjørður) 北岸的山坡之上，紧邻海岸线，海岸公路就在它的上方。从机场出发向西只需要 10 分钟就可以到 Bøur 村。在村的东头驶下公路有一个小的公共停车场可以停车。注意不要开车进到村子里，村路很窄，仅限居民使用，非常容易堵车。
+
+村子里的房子多数都是石砌基座，黑色焦油木质墙板，草皮屋顶，经典的法罗群岛传统木屋。有一户人家的露台上还有一栋非常可爱的迷你小木屋。此外还有一座建于 1865 年的小教堂，一个漂亮的小花园，一条不算小的瀑布，也许还会碰到两条热情的牧羊犬，一定要陪着你逛完村子才肯离开。
+
+[.gallery.gallery-wide]
+--
+.Bøur 村的教堂。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-church-3x4-900.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-church-3x4-900.avif 900w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-church-3x4-1800.avif 1800w"]
+
+.Bøur 村中的草皮屋顶（Turf roof）迷你小木屋。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-turf-roof-shed-3x4-900.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-turf-roof-shed-3x4-900.avif 900w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-turf-roof-shed-3x4-1800.avif 1800w"]
+--
+
+Bøur 村没有超市或杂货店，不过在村子东面 3 公里之外、靠近机场的邻镇**瑟沃格** (Sørvágur) 有间小超市 (Á Sørvágur) 可以补给。
+
+在靠近村落中心的主路旁，有一栋独立的白色石砌房子，非常不起眼，没有明显的标记，只是在窗玻璃贴了一张纸，写着**公共厕所** (Alment vesi / Toilet)，门旁还备有 AED 箱子。
+
+.Bøur 村中的公共卫生间。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-toilet-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-toilet-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-toilet-4x3-2400.avif 2400w"]
+
+Bøur 村的位置得天独厚，东边不远的坡地上就是 aff:fo-the-view[] 度假小屋，这里的几间温馨的草顶小屋是附近绝佳的住宿选项之一。更重要的是，这里坐拥无敌海景。正对着人称“海上拱门”的大小海蚀柱 (Drangarnir)，高耸的尖峰岛 (Tindhólmur) 和低矮的鹅岛 (Gáshólmur)，还有似乎总是笼罩在云雾中的“海鹦之都”米基内斯岛 (Mykines)。
+
+尖峰岛的名字 Tindhólmur 也是典型的维京名字。第一部分 _tind_ 很常见，意思是“尖峰”；第二部分 _hólmur_ 更常见，意思是“小岛”。这个名字是因为这座岛的五个明显的小尖峰。有趣的是，五个小尖峰也都有名字。译成中文分别是“最远的”、“鹰”、“小的”、“宽的”和“弯的”。第二个大概是因为看上去像一只蹲着的鹰，其他的不言自明。
+
+.在 Bøur 村东侧公路旁的经典全景机位，前景是草皮屋顶木屋，眺望峡湾中的 Tindhólmur 尖峰岛和 Drangarnir 天然拱门海蚀柱，以及远处的海鹦之都 Mykines 岛。
+image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-the-view-cottages-4x3-1200.avif[srcset="https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-the-view-cottages-4x3-1200.avif 1200w, https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-islands-bour/bour-faroe-islands-the-view-cottages-4x3-2400.avif 2400w"]
+
+[#pois-map]
+== 地图
+
+这里附上这篇攻略中提到的重要兴趣点的地图。
+
+++++
+{% include map-pois.html source="fo-bour" %}
+++++
