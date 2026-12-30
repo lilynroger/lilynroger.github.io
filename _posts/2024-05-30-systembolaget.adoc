@@ -35,7 +35,7 @@ image::https://assets.lilyroger.com/images/trips/2024/scandinavia/systembolaget/
 在干草广场上，音乐厅的斜对面，就是斯德哥尔摩最著名的干草广场食品大厅 (Hötorgshallen)。
 
 ++++
-{% include map-pois.html source="sweden-stockholm-hotorgshallen-poi" %}
+{% include map-pois.html source="sweden-stockholm-hotorgshallen" %}
 ++++
 
 干草广场食品大厅的入口门上挂着醒目的绿色 Systembolaget 招牌，而酒类专卖店就在食品大厅的地下。

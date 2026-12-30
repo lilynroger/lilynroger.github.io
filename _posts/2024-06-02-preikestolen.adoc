@@ -64,7 +64,7 @@ description: 布道石 (Preikestolen) 是吕瑟峡湾 (Lysefjord) 之上的一�
 参考下面的交互式地图：
 
 ++++
-{% include map-pois.html source="norway-preikestolen-pois" showLabels="true" %}
+{% include map-pois.html source="norway-preikestolen" showLabels="true" %}
 ++++
 
 布道石徒步路线的起点在**布道石大本营** ({url-preikestolenbasecamp}[Preikestolen BaseCamp])。自驾前往无疑是最便捷、灵活和可靠的方式。特别是如果想要最佳的徒步体验，拍出完美的照片，好天气是关键。密切关注天气，能够随时出发去布道石很重要。自驾从布道石附近最大的城市斯塔万格 (Stavanger) 出发大约需要 40 分钟。途中要经过收费的海底隧道系统 {url-ryfast}[Ryfast Tunnels]。

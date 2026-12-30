@@ -175,7 +175,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/day-trip-vag
 附上法罗群岛沃格岛一日游的兴趣点交互式地图：
 
 ++++
-{% include map-pois.html source="denmark-faroe-islands-vagar-day-trip-pois" %}
+{% include map-pois.html source="faroe-islands-vagar-day-trip" %}
 ++++
 
 [#_resources]

@@ -219,7 +219,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/public-trans
 附上哥本哈根相关兴趣点的交互式地图：
 
 ++++
-{% include map-pois.html source="denmark-copenhagen-public-transport-pois" id="denmark-copenhagen-public-transport-pois" %}
+{% include map-pois.html source="denmark-copenhagen-public-transport" id="denmark-copenhagen-public-transport" %}
 ++++
 
 [#resources]

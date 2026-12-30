@@ -59,7 +59,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/hiking-troll
 其中 Úti á Trøð 是一条破旧的老路，就是沿着这条路徒步前往女巫手指的观景点。参考下面的地图（标记 P 是停车场，而 V 就是观景点）：
 
 ++++
-{% include map-pois.html source="denmark-faroe-islands-hiking-trollkonufingur-pois" showLabels="true" %}
+{% include map-pois.html source="faroe-islands-hiking-trollkonufingur" showLabels="true" %}
 ++++
 
 **注意：**在 Úti á Trøð 这条路必须有土地拥有者的允许才能开车，所以只能徒步，车要停在停车场。如果这个三叉路口的停车场停满了，村子低处还有另外的停车场，不过稍远些。值得一提的是有的导航软件中会标记出这个小停车场，而有的则没有，导航到公路汇合点就可以了。
@@ -125,5 +125,5 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/hiking-troll
 附上相关的点位地图：
 
 ++++
-{% include map-pois.html source="denmark-faroe-islands-hiking-trollkonufingur-midvagur-pois" showLabels="true" %}
+{% include map-pois.html source="faroe-islands-hiking-trollkonufingur-midvagur" showLabels="true" %}
 ++++

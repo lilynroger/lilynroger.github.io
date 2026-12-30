@@ -107,5 +107,5 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 鲸湾路是法罗群岛旅游观光公路中的一条，别称“萨克松之路”。萨克松之路穿过狭长的山谷，沿途极其僻静，但风景秀丽。不过这条路大部分路段都很狭窄，只有一条车道。开车时请留意路边带有蓝色“M”标志的会车避让区，遇到对向来车需提前驶进避让区避让。
 
 ++++
-{% include map-pois.html source="faroe-islands-saksun-pois" %}
+{% include map-pois.html source="faroe-islands-saksun" %}
 ++++

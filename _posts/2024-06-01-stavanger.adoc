@@ -36,7 +36,7 @@ tagline: 布道石和奇迹石的门户
 **斯塔万格** (Stavanger) 是挪威的第四大城市，西海岸的枢纽之一，同时还是石油之都。这里不但拥有历史悠久的老城和多彩的步行街，更是前往挪威四大峡湾之一**吕瑟峡湾** (Lysefjord) 的门户，是挑战挪威三大奇石中**布道石** (Preikestolen/Pulpit Rock) 和**奇迹石** (Kjeragbolten) 的理想大本营。
 
 ++++
-{% include map-pois.html source="norway-major-cities-stavanger-focus-pois" %}
+{% include map-pois.html source="norway-major-cities-stavanger-focus" %}
 ++++
 
 toc::[]
@@ -167,7 +167,7 @@ image::https://assets.lilyroger.com/images/trips/2024/scandinavia/stavanger/sver
 附上斯塔万格极其周边兴趣点的交互式地图：
 
 ++++
-{% include map-pois.html id="map-stavanger-pois" source="norway-stavanger-pois" %}
+{% include map-pois.html source="norway-stavanger" %}
 ++++
 
 斯塔万格、卑尔根和奥勒松同为峡湾挪威西海岸的主要城市，从游客角度来看如何比较呢？

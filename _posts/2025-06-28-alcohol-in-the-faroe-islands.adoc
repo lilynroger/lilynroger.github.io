@@ -89,7 +89,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/alcohol-in-t
 附上法罗群岛买酒的相关兴趣点交互式地图：
 
 ++++
-{% include map-pois.html source="denmark-faroe-islands-buying-alcohol-pois" %}
+{% include map-pois.html source="faroe-islands-buying-alcohol" %}
 ++++
 
 [#reources]

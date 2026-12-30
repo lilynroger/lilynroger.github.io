@@ -142,7 +142,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/airport-fae/
 附上法罗群岛沃格机场相关兴趣点的交互式地图：
 
 ++++
-{% include map-pois.html source="denmark-faroe-islands-vagar-airport-pois" %}
+{% include map-pois.html source="faroe-islands-vagar-airport" %}
 ++++
 
 [#resources]

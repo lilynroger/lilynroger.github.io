@@ -51,7 +51,7 @@ description: 这是我们十八天的罗弗敦群岛 (The Lofoten Islands) 和�
 下面的地图标出了这次旅行途经的主要城市和群岛：我们从哥本哈根进入申根区，最后由奥斯陆离开。
 
 ++++
-{% include map-pois.html source="lofoten-faroe-itinerary-pois" showLabels="true" %}
+{% include map-pois.html source="lofoten-faroe-itinerary" showLabels="true" %}
 ++++
 
 [#goals-in-faroe]

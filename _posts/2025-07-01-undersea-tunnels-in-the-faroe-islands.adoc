@@ -141,5 +141,5 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 这里附上法罗群岛海底隧道的地图：
 
 ++++
-{% include map-pois.html source="denmark-faroe-undersea-tunnels-pois" %}
+{% include map-pois.html source="faroe-islands-undersea-tunnels" %}
 ++++

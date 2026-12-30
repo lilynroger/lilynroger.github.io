@@ -105,5 +105,5 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 这里附上这篇攻略中提到的重要兴趣点的地图。
 
 ++++
-{% include map-pois.html source="faroe-islands-eidi-pois" %}
+{% include map-pois.html source="faroe-islands-eidi" %}
 ++++

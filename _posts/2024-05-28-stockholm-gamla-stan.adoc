@@ -29,7 +29,7 @@ description: 这篇攻略涵盖斯德哥尔摩老城 (Gamla Stan / Old Town) 中
 这篇攻略涵盖包括大广场 (Stortorget)、王宫 (Kungliga Slottet)、大教堂 (Storkyrkan) 等核心景点，还有一些小众宝藏店铺，当然也有“最窄小巷” 和“最小户外雕像”这种有点离谱的网红打卡点。
 
 ++++
-{% include map-pois.html source="sweden-stockholm-gamla-stan-pois" %}
+{% include map-pois.html source="sweden-stockholm-gamla-stan" %}
 ++++
 
 广义的老城还包括西侧的骑士岛 (Riddarholmen) 和北侧的圣灵岛 (Helgeandsholmen) 两座更小的岛。骑士岛也是斯德哥尔摩必游景点之一，参考我们的攻略：{link-riddarholmen}。

@@ -85,7 +85,7 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/drone-laws-f
 以下热门航拍地点位于沃格机场或直升机着陆点限飞范围内。除非取得主管机关及相关设施管理方许可，否则不要在这些范围内飞行。地图上的标记仅用于提示景点位置，不代表限飞范围边界。
 
 ++++
-{% include map-pois.html source="faroe-islands-drone-no-fly-hotspots-pois" id="faroe-drone-no-fly-hotspots-map" %}
+{% include map-pois.html source="faroe-islands-drone-no-fly-hotspots" id="faroe-drone-no-fly-hotspots-map" %}
 ++++
 
 * **悬湖 (Sørvágsvatn/Leitisvatn)**：位于沃格机场 5 公里限飞范围内。

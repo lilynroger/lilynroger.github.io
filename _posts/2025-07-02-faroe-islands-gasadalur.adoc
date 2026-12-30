@@ -99,5 +99,5 @@ image::https://assets.lilyroger.com/images/trips/2025/lofoten-faroe/faroe-island
 这段小路的尽头是一处栅栏门，这里有一个岔路向下可以回到村子里。
 
 ++++
-{% include map-pois.html source="faroe-islands-gasadalur-pois" %}
+{% include map-pois.html source="faroe-islands-gasadalur" %}
 ++++
