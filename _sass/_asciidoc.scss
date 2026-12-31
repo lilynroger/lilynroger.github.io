@@ -250,33 +250,36 @@ p.tableblock {
 article,
 .article {
 
-  --font-size: 1.125rem;
+  --article-font-size: 1.125rem;
+  --article-line-height: 2rem;
+  --article-spacer-block: 2rem;
+  --article-spacer-compact: calc(var(--article-spacer-block) * 0.5);
+  --article-spacer-heading-before: var(--article-spacer-compact);
 
   h4,
   .h4 {
-    font-size: calc(var(--font-size));
+    font-size: var(--article-font-size);
   }
 
   h3,
   .h3 {
-    font-size: calc(var(--font-size) + 0.25rem);
+    font-size: calc(var(--article-font-size) + 0.25rem);
   }
 
   h2,
   .h2 {
-    font-size: calc(var(--font-size) + 0.5rem);
+    font-size: calc(var(--article-font-size) + 0.5rem);
   }
 
   h1,
   .h1 {
-    font-size: calc(var(--font-size) + 0.75rem);
+    font-size: calc(var(--article-font-size) + 0.75rem);
   }
 }
 
 article,
 .article {
 
-  --spacer-paragraph: 1.5rem;
   --article-grid-gap: clamp(0.5rem, 1.5vw, 1.5rem);
 
   .article-header {
@@ -288,8 +291,9 @@ article,
     grid-column: 1 / -1;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     column-gap: var(--article-grid-gap);
-    font-size: 1.125rem;
-    line-height: 1.75;
+    row-gap: var(--article-spacer-block);
+    font-size: var(--article-font-size);
+    line-height: var(--article-line-height);
     width: 100%;
     margin-inline: auto;
   }
@@ -321,6 +325,7 @@ article,
     grid-column: 1 / -1;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     column-gap: var(--article-grid-gap);
+    row-gap: var(--article-spacer-block);
     width: 100%;
     max-width: none;
     justify-self: stretch;
@@ -341,7 +346,7 @@ article,
   }
 
   .article-body .openblock.gallery {
-    margin-block: var(--spacer-paragraph);
+    margin-block: var(--article-spacer-block);
   }
 
   .article-body .openblock.gallery > .content {
@@ -457,7 +462,7 @@ article,
 
   // 增加段落呼吸感和提升长文易读性
   :where(p, ul, ol) {
-    margin-bottom: var(--spacer-paragraph);
+    margin-block: 0;
   }
 
   :where(li>ul) {
@@ -465,16 +470,29 @@ article,
     margin-bottom: 0;
   }
 
-  /* 标题边距：上大下小原则 */
+  /* 标题前增加层级间距，标题后沿用正文块间距 */
   :where(h2, h3, h4) {
-    margin-top: calc(var(--spacer-paragraph) * 1.5);
-    margin-bottom: var(--spacer-paragraph);
+    margin-top: var(--article-spacer-heading-before);
+    margin-bottom: 0;
     font-weight: 500;
   }
 
   /* 如果标题紧跟在另一个标题后面（取消重复的大间距） */
   :where(h2+h3, h3+h4) {
-    margin-top: var(--spacer-paragraph);
+    margin-top: 0;
+  }
+
+  .article-body .paragraph,
+  .article-body .ulist,
+  .article-body .imageblock,
+  .article-body .openblock.gallery,
+  .article-body .quoteblock,
+  .article-body .lr-route-facts {
+    margin-block: 0;
+  }
+
+  .article-body table.tableblock {
+    margin-block: 0;
   }
 
   :where(a) {
@@ -490,7 +508,7 @@ article,
 
   /* 优化 Asciidoctor TOC */
   .toc .title {
-    margin-bottom: 1rem;
+    margin-bottom: var(--article-spacer-compact);
   }
 
   td p:last-child {
@@ -516,8 +534,8 @@ article,
   }
 
   .imageblock {
-    margin-top: calc(var(--spacer-paragraph) * 1);
-    margin-bottom: calc(var(--spacer-paragraph) * 1);
+    margin-top: var(--article-spacer-block);
+    margin-bottom: var(--article-spacer-block);
   }
 
   .figure {
@@ -634,7 +652,7 @@ article,
 
     .article-body .openblock.gallery > .content {
       grid-template-columns: minmax(0, 1fr);
-      row-gap: var(--spacer-paragraph);
+      row-gap: var(--article-spacer-block);
     }
 
     .article-post-nav {
@@ -683,8 +701,8 @@ aside.related {
 
   .card-title {
     font-size: 1em;
-    margin-top: var(--spacer-paragraph);
-    margin-bottom: var(--spacer-paragraph);
+    margin-top: var(--article-spacer-block);
+    margin-bottom: var(--article-spacer-block);
     /* $spacer is the default for level 3 */
   }
 
@@ -705,8 +723,8 @@ aside.related {
 article {
   .quoteblock {
     position: relative;
-    padding: calc(var(--spacer-paragraph) * 1) 3em;
-    margin: var(--spacer-paragraph) 0;
+    padding: var(--article-spacer-block) 3em;
+    margin: var(--article-spacer-block) 0;
     background: var(--bs-tertiary-bg);
     overflow: hidden;
   }
@@ -714,8 +732,8 @@ article {
   .quoteblock::before {
     content: "\201C";
     position: absolute;
-    left: calc(var(--spacer-paragraph) / 2);
-    top: calc(var(--spacer-paragraph) / 2);
+    left: var(--article-spacer-compact);
+    top: var(--article-spacer-compact);
     font-size: 6em;
     color: $orange;
     font-family: Georgia, serif; // 衬线体引号通常更好看
@@ -758,8 +776,8 @@ article {
 //
 table.tableblock {
   width: 100%;
-  margin-top: calc(var(--spacer-paragraph) * 1.5);
-  margin-bottom: calc(var(--spacer-paragraph) * 1.5);
+  margin-top: calc(var(--article-spacer-block) * 1.5);
+  margin-bottom: calc(var(--article-spacer-block) * 1.5);
   color: var(--bs-body-color);
   border-color: var(--bs-border-color);
   border-collapse: collapse;
