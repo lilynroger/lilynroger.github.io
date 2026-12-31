@@ -1,0 +1,23 @@
+- name = attr 'name'
+- is_aside = role.to_s.split.include?('aside') || attributes[1] == 'aside'
+- classes = ['admonition', name, role].compact.join(' ')
+- label = title? ? title : attr('textlabel')
+- if is_aside
+  aside class=classes id=id role="note"
+    - if content_model == :simple
+      p
+        strong = "#{label}："
+        = content
+    - else
+      p
+        strong = "#{label}："
+      = content
+- elsif content_model == :simple
+  p class=classes id=id role="note"
+    strong = "#{label}："
+    = content
+- else
+  div class=classes id=id role="note"
+    p
+      strong = "#{label}："
+    = content

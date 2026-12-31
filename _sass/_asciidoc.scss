@@ -58,32 +58,6 @@ span.icon>.fa {
   cursor: default;
 }
 
-.admonitionblock {
-  margin: 2rem 0;
-  border-top: 1px solid var(--bs-border-color);
-  border-bottom: 1px solid var(--bs-border-color);
-  padding: 1rem 0;
-}
-
-/* 重置原表格 */
-.admonitionblock table,
-.admonitionblock tr,
-.admonitionblock td {
-  display: block !important;
-  width: 100% !important;
-  padding: 0 !important;
-  border: none !important;
-}
-
-.admonitionblock td.icon {
-  display: none !important;
-}
-
-.admonitionblock td.content {
-  color: var(--bs-secondary-color);
-  font-size: 1rem;
-}
-
 .toc {
   #toctitle {
     font-weight: bold;
@@ -541,8 +515,7 @@ article,
     vertical-align: bottom;
   }
 
-  .imageblock,
-  .admonitionblock {
+  .imageblock {
     margin-top: calc(var(--spacer-paragraph) * 1);
     margin-bottom: calc(var(--spacer-paragraph) * 1);
   }
