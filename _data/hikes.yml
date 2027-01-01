@@ -44,7 +44,7 @@ difficulties:
         label: 简单
         label_en: Easy
         icon: |-
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-label="Easy trail icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-hidden="true">
             <circle cx="62" cy="18" r="9" fill="none" stroke="currentColor" stroke-width="5"/>
             <polygon points="8,76 42,20 76,76" fill="#2E7D32"/>
             <polyline points="29,42 36,36 42,41 48,36 55,42" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
@@ -57,7 +57,7 @@ difficulties:
         label: 中等
         label_en: Medium
         icon: |-
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-label="Medium trail icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-hidden="true">
             <circle cx="62" cy="18" r="9" fill="none" stroke="currentColor" stroke-width="5"/>
             <polygon points="8,76 42,20 76,76" fill="#1D6398"/>
             <polyline points="29,42 36,36 42,41 48,36 55,42" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
@@ -70,7 +70,7 @@ difficulties:
         label: 困难
         label_en: Challenging
         icon: |-
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-label="Challenging trail icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-hidden="true">
             <circle cx="62" cy="18" r="9" fill="none" stroke="currentColor" stroke-width="5"/>
             <polygon points="8,76 42,20 76,76" fill="#A63A33"/>
             <polyline points="29,42 36,36 42,41 48,36 55,42" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
@@ -83,7 +83,7 @@ difficulties:
         label: 专业
         label_en: Expert
         icon: |-
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-label="Expert trail icon">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 85" width="18" height="18" style="vertical-align: -0.15em; display: inline-block;" aria-hidden="true">
             <circle cx="62" cy="18" r="9" fill="none" stroke="currentColor" stroke-width="5"/>
             <polygon points="8,76 42,20 76,76" fill="#1A1A1A"/>
             <polyline points="29,42 36,36 42,41 48,36 55,42" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
